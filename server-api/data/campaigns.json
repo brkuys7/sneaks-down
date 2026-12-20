@@ -1,0 +1,20 @@
+[
+  {
+    "id": "cmp1",
+    "slug": "kis-sezonu-indirimi",
+    "title": "Sezon Sonu %30'a Varan İndirim",
+    "description": "Seçili sneaker, bot ve dış giyim ürünlerinde büyük fırsatlar seni bekliyor.",
+    "bannerImage": "https://picsum.photos/seed/campaign-1/1000/400",
+    "discountText": "%30 İndirim",
+    "endDate": "2027-01-31"
+  },
+  {
+    "id": "cmp2",
+    "slug": "streetwear-kombin-firsatlari",
+    "title": "Streetwear Kombin Günleri",
+    "description": "Hoodie ve eşofman altı alışverişlerinde ekstra avantaj.",
+    "bannerImage": "https://picsum.photos/seed/campaign-2/1000/400",
+    "discountText": "Ekstra %15",
+    "endDate": "2027-02-15"
+  }
+]

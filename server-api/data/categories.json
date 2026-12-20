@@ -1,0 +1,62 @@
+[
+  {
+    "id": "c1",
+    "name": "Sneaker",
+    "slug": "sneaker",
+    "description": "Günlük ve ikonik spor ayakkabılar"
+  },
+  {
+    "id": "c2",
+    "name": "Basketbol Ayakkabısı",
+    "slug": "basketbol-ayakkabisi",
+    "description": "Saha ve sokak için yüksek performans"
+  },
+  {
+    "id": "c3",
+    "name": "Koşu Ayakkabısı",
+    "slug": "kosu-ayakkabisi",
+    "description": "Hafif ve yastıklamalı koşu modelleri"
+  },
+  {
+    "id": "c4",
+    "name": "Bot & Outdoor",
+    "slug": "bot-outdoor",
+    "description": "Zorlu hava koşullarına uygun modeller"
+  },
+  {
+    "id": "c5",
+    "name": "Sweatshirt & Hoodie",
+    "slug": "sweatshirt-hoodie",
+    "description": "Oversize ve rahat sokak giyimi"
+  },
+  {
+    "id": "c6",
+    "name": "Tişört",
+    "slug": "tisort",
+    "description": "Baskılı ve basic t-shirt çeşitleri"
+  },
+  {
+    "id": "c7",
+    "name": "Eşofman Altı",
+    "slug": "esofman-alti",
+    "description": "Jogger ve bol kesim eşofmanlar"
+  },
+  {
+    "id": "c8",
+    "name": "Ceket & Mont",
+    "slug": "ceket-mont",
+    "description": "Mevsimlik rüzgarlık ve kışlık montlar"
+  },
+  {
+    "id": "c9",
+    "name": "Çanta",
+    "slug": "canta",
+    "description": "Sırt ve bel çantaları"
+  },
+  {
+    "id": "c10",
+    "name": "Şapka & Aksesuar",
+    "slug": "sapka-aksesuar",
+    "description": "Cap, bere ve çorap koleksiyonu"
+  }
+]

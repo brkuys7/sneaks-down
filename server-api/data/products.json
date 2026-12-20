@@ -1,0 +1,5694 @@
+[
+  {
+    "id": "p1",
+    "slug": "nike-air-force-1-low-1",
+    "name": "Nike Air Force 1 Low #1",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c1",
+    "categorySlug": "sneaker",
+    "price": 2380,
+    "originalPrice": 2800,
+    "discountRate": 15,
+    "description": "Nike imzalı Air Force 1 Low, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/nike-air-force-1-low-1-1/600/600",
+      "https://picsum.photos/seed/nike-air-force-1-low-1-2/600/600",
+      "https://picsum.photos/seed/nike-air-force-1-low-1-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 39,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 40,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 41,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 42,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 43,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 44,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 3.8,
+    "reviewCount": 4,
+    "isNew": true,
+    "isFeatured": true
+  },
+  {
+    "id": "p2",
+    "slug": "jordan-dunk-low-retro-2",
+    "name": "Jordan Dunk Low Retro #2",
+    "brandId": "b2",
+    "brandName": "Jordan",
+    "categoryId": "c2",
+    "categorySlug": "basketbol-ayakkabisi",
+    "price": 3450,
+    "description": "Jordan imzalı Dunk Low Retro, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/jordan-dunk-low-retro-2-1/600/600",
+      "https://picsum.photos/seed/jordan-dunk-low-retro-2-2/600/600",
+      "https://picsum.photos/seed/jordan-dunk-low-retro-2-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 39,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 40,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 41,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 42,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 43,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 44,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 3.9,
+    "reviewCount": 7,
+    "isNew": true,
+    "isFeatured": false
+  },
+  {
+    "id": "p3",
+    "slug": "adidas-air-max-90-3",
+    "name": "Adidas Air Max 90 #3",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c3",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 4100,
+    "description": "Adidas imzalı Air Max 90, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/adidas-air-max-90-3-1/600/600",
+      "https://picsum.photos/seed/adidas-air-max-90-3-2/600/600",
+      "https://picsum.photos/seed/adidas-air-max-90-3-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 39,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 40,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 41,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 42,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 43,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 44,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 10,
+    "isNew": true,
+    "isFeatured": false
+  },
+  {
+    "id": "p4",
+    "slug": "new-balance-air-jordan-1-mid-4",
+    "name": "New Balance Air Jordan 1 Mid #4",
+    "brandId": "b4",
+    "brandName": "New Balance",
+    "categoryId": "c4",
+    "categorySlug": "bot-outdoor",
+    "price": 4038,
+    "originalPrice": 4750,
+    "discountRate": 15,
+    "description": "New Balance imzalı Air Jordan 1 Mid, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/new-balance-air-jordan-1-mid-4-1/600/600",
+      "https://picsum.photos/seed/new-balance-air-jordan-1-mid-4-2/600/600",
+      "https://picsum.photos/seed/new-balance-air-jordan-1-mid-4-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 39,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 40,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 41,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 42,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 43,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 44,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 13,
+    "isNew": true,
+    "isFeatured": false
+  },
+  {
+    "id": "p5",
+    "slug": "puma-samba-og-5",
+    "name": "Puma Samba OG #5",
+    "brandId": "b5",
+    "brandName": "Puma",
+    "categoryId": "c5",
+    "categorySlug": "sweatshirt-hoodie",
+    "price": 2700,
+    "description": "Puma imzalı Samba OG, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/puma-samba-og-5-1/600/600",
+      "https://picsum.photos/seed/puma-samba-og-5-2/600/600",
+      "https://picsum.photos/seed/puma-samba-og-5-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 16,
+    "isNew": true,
+    "isFeatured": false
+  },
+  {
+    "id": "p6",
+    "slug": "vans-gazelle-indoor-6",
+    "name": "Vans Gazelle Indoor #6",
+    "brandId": "b6",
+    "brandName": "Vans",
+    "categoryId": "c6",
+    "categorySlug": "tisort",
+    "price": 3150,
+    "description": "Vans imzalı Gazelle Indoor, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/vans-gazelle-indoor-6-1/600/600",
+      "https://picsum.photos/seed/vans-gazelle-indoor-6-2/600/600",
+      "https://picsum.photos/seed/vans-gazelle-indoor-6-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "M",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "L",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "XL",
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 19,
+    "isNew": true,
+    "isFeatured": true
+  },
+  {
+    "id": "p7",
+    "slug": "converse-forum-low-7",
+    "name": "Converse Forum Low #7",
+    "brandId": "b7",
+    "brandName": "Converse",
+    "categoryId": "c7",
+    "categorySlug": "esofman-alti",
+    "price": 765,
+    "originalPrice": 900,
+    "discountRate": 15,
+    "description": "Converse imzalı Forum Low, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/converse-forum-low-7-1/600/600",
+      "https://picsum.photos/seed/converse-forum-low-7-2/600/600",
+      "https://picsum.photos/seed/converse-forum-low-7-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "M",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "L",
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "XL",
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 22,
+    "isNew": true,
+    "isFeatured": false
+  },
+  {
+    "id": "p8",
+    "slug": "the-north-face-9060-suede-8",
+    "name": "The North Face 9060 Suede #8",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c8",
+    "categorySlug": "ceket-mont",
+    "price": 1350,
+    "description": "The North Face imzalı 9060 Suede, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/the-north-face-9060-suede-8-1/600/600",
+      "https://picsum.photos/seed/the-north-face-9060-suede-8-2/600/600",
+      "https://picsum.photos/seed/the-north-face-9060-suede-8-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "M",
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "L",
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "XL",
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 25,
+    "isNew": true,
+    "isFeatured": false
+  },
+  {
+    "id": "p9",
+    "slug": "nike-550-classic-9",
+    "name": "Nike 550 Classic #9",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c9",
+    "categorySlug": "canta",
+    "price": 1800,
+    "description": "Nike imzalı 550 Classic, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/nike-550-classic-9-1/600/600",
+      "https://picsum.photos/seed/nike-550-classic-9-2/600/600",
+      "https://picsum.photos/seed/nike-550-classic-9-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "M",
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "L",
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "XL",
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 28,
+    "isNew": true,
+    "isFeatured": false
+  },
+  {
+    "id": "p10",
+    "slug": "jordan-suede-classic-10",
+    "name": "Jordan Suede Classic #10",
+    "brandId": "b2",
+    "brandName": "Jordan",
+    "categoryId": "c10",
+    "categorySlug": "sapka-aksesuar",
+    "price": 1913,
+    "originalPrice": 2250,
+    "discountRate": 15,
+    "description": "Jordan imzalı Suede Classic, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/jordan-suede-classic-10-1/600/600",
+      "https://picsum.photos/seed/jordan-suede-classic-10-2/600/600",
+      "https://picsum.photos/seed/jordan-suede-classic-10-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 31,
+    "isNew": true,
+    "isFeatured": false
+  },
+  {
+    "id": "p11",
+    "slug": "adidas-old-skool-11",
+    "name": "Adidas Old Skool #11",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c1",
+    "categorySlug": "sneaker",
+    "price": 4100,
+    "description": "Adidas imzalı Old Skool, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/adidas-old-skool-11-1/600/600",
+      "https://picsum.photos/seed/adidas-old-skool-11-2/600/600",
+      "https://picsum.photos/seed/adidas-old-skool-11-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 39,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 40,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 41,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 42,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 43,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 44,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 34,
+    "isNew": true,
+    "isFeatured": true
+  },
+  {
+    "id": "p12",
+    "slug": "new-balance-chuck-70-high-12",
+    "name": "New Balance Chuck 70 High #12",
+    "brandId": "b4",
+    "brandName": "New Balance",
+    "categoryId": "c2",
+    "categorySlug": "basketbol-ayakkabisi",
+    "price": 4750,
+    "description": "New Balance imzalı Chuck 70 High, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/new-balance-chuck-70-high-12-1/600/600",
+      "https://picsum.photos/seed/new-balance-chuck-70-high-12-2/600/600",
+      "https://picsum.photos/seed/new-balance-chuck-70-high-12-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 39,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 40,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 41,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 42,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 43,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 44,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 37,
+    "isNew": true,
+    "isFeatured": false
+  },
+  {
+    "id": "p13",
+    "slug": "puma-1996-retro-nuptse-13",
+    "name": "Puma 1996 Retro Nuptse #13",
+    "brandId": "b5",
+    "brandName": "Puma",
+    "categoryId": "c3",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 4590,
+    "originalPrice": 5400,
+    "discountRate": 15,
+    "description": "Puma imzalı 1996 Retro Nuptse, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/puma-1996-retro-nuptse-13-1/600/600",
+      "https://picsum.photos/seed/puma-1996-retro-nuptse-13-2/600/600",
+      "https://picsum.photos/seed/puma-1996-retro-nuptse-13-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 39,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 40,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 41,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 42,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 43,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 44,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 40,
+    "isNew": true,
+    "isFeatured": false
+  },
+  {
+    "id": "p14",
+    "slug": "vans-tech-fleece-14",
+    "name": "Vans Tech Fleece #14",
+    "brandId": "b6",
+    "brandName": "Vans",
+    "categoryId": "c4",
+    "categorySlug": "bot-outdoor",
+    "price": 6050,
+    "description": "Vans imzalı Tech Fleece, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/vans-tech-fleece-14-1/600/600",
+      "https://picsum.photos/seed/vans-tech-fleece-14-2/600/600",
+      "https://picsum.photos/seed/vans-tech-fleece-14-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 39,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 40,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 41,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 42,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 43,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 44,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 3.8,
+    "reviewCount": 43,
+    "isNew": true,
+    "isFeatured": false
+  },
+  {
+    "id": "p15",
+    "slug": "converse-air-force-1-low-15",
+    "name": "Converse Air Force 1 Low #15",
+    "brandId": "b7",
+    "brandName": "Converse",
+    "categoryId": "c5",
+    "categorySlug": "sweatshirt-hoodie",
+    "price": 1800,
+    "description": "Converse imzalı Air Force 1 Low, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/converse-air-force-1-low-15-1/600/600",
+      "https://picsum.photos/seed/converse-air-force-1-low-15-2/600/600",
+      "https://picsum.photos/seed/converse-air-force-1-low-15-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 3.9,
+    "reviewCount": 46,
+    "isNew": true,
+    "isFeatured": false
+  },
+  {
+    "id": "p16",
+    "slug": "the-north-face-dunk-low-retro-16",
+    "name": "The North Face Dunk Low Retro #16",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c6",
+    "categorySlug": "tisort",
+    "price": 1913,
+    "originalPrice": 2250,
+    "discountRate": 15,
+    "description": "The North Face imzalı Dunk Low Retro, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/the-north-face-dunk-low-retro-16-1/600/600",
+      "https://picsum.photos/seed/the-north-face-dunk-low-retro-16-2/600/600",
+      "https://picsum.photos/seed/the-north-face-dunk-low-retro-16-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "M",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "L",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "XL",
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 4,
+    "isNew": true,
+    "isFeatured": true
+  },
+  {
+    "id": "p17",
+    "slug": "nike-air-max-90-17",
+    "name": "Nike Air Max 90 #17",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c7",
+    "categorySlug": "esofman-alti",
+    "price": 2700,
+    "description": "Nike imzalı Air Max 90, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/nike-air-max-90-17-1/600/600",
+      "https://picsum.photos/seed/nike-air-max-90-17-2/600/600",
+      "https://picsum.photos/seed/nike-air-max-90-17-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "M",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "L",
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "XL",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 7,
+    "isNew": true,
+    "isFeatured": false
+  },
+  {
+    "id": "p18",
+    "slug": "jordan-air-jordan-1-mid-18",
+    "name": "Jordan Air Jordan 1 Mid #18",
+    "brandId": "b2",
+    "brandName": "Jordan",
+    "categoryId": "c8",
+    "categorySlug": "ceket-mont",
+    "price": 3150,
+    "description": "Jordan imzalı Air Jordan 1 Mid, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/jordan-air-jordan-1-mid-18-1/600/600",
+      "https://picsum.photos/seed/jordan-air-jordan-1-mid-18-2/600/600",
+      "https://picsum.photos/seed/jordan-air-jordan-1-mid-18-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "M",
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "L",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "XL",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 10,
+    "isNew": true,
+    "isFeatured": false
+  },
+  {
+    "id": "p19",
+    "slug": "adidas-samba-og-19",
+    "name": "Adidas Samba OG #19",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c9",
+    "categorySlug": "canta",
+    "price": 765,
+    "originalPrice": 900,
+    "discountRate": 15,
+    "description": "Adidas imzalı Samba OG, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/adidas-samba-og-19-1/600/600",
+      "https://picsum.photos/seed/adidas-samba-og-19-2/600/600",
+      "https://picsum.photos/seed/adidas-samba-og-19-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "M",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "L",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "XL",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 13,
+    "isNew": true,
+    "isFeatured": false
+  },
+  {
+    "id": "p20",
+    "slug": "new-balance-gazelle-indoor-20",
+    "name": "New Balance Gazelle Indoor #20",
+    "brandId": "b4",
+    "brandName": "New Balance",
+    "categoryId": "c10",
+    "categorySlug": "sapka-aksesuar",
+    "price": 1350,
+    "description": "New Balance imzalı Gazelle Indoor, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/new-balance-gazelle-indoor-20-1/600/600",
+      "https://picsum.photos/seed/new-balance-gazelle-indoor-20-2/600/600",
+      "https://picsum.photos/seed/new-balance-gazelle-indoor-20-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 16,
+    "isNew": true,
+    "isFeatured": false
+  },
+  {
+    "id": "p21",
+    "slug": "puma-forum-low-21",
+    "name": "Puma Forum Low #21",
+    "brandId": "b5",
+    "brandName": "Puma",
+    "categoryId": "c1",
+    "categorySlug": "sneaker",
+    "price": 5400,
+    "description": "Puma imzalı Forum Low, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/puma-forum-low-21-1/600/600",
+      "https://picsum.photos/seed/puma-forum-low-21-2/600/600",
+      "https://picsum.photos/seed/puma-forum-low-21-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 39,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 40,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 41,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 42,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 43,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 44,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 19,
+    "isNew": false,
+    "isFeatured": true
+  },
+  {
+    "id": "p22",
+    "slug": "vans-9060-suede-22",
+    "name": "Vans 9060 Suede #22",
+    "brandId": "b6",
+    "brandName": "Vans",
+    "categoryId": "c2",
+    "categorySlug": "basketbol-ayakkabisi",
+    "price": 5143,
+    "originalPrice": 6050,
+    "discountRate": 15,
+    "description": "Vans imzalı 9060 Suede, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/vans-9060-suede-22-1/600/600",
+      "https://picsum.photos/seed/vans-9060-suede-22-2/600/600",
+      "https://picsum.photos/seed/vans-9060-suede-22-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 39,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 40,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 41,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 42,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 43,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 44,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 22,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p23",
+    "slug": "converse-550-classic-23",
+    "name": "Converse 550 Classic #23",
+    "brandId": "b7",
+    "brandName": "Converse",
+    "categoryId": "c3",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 6700,
+    "description": "Converse imzalı 550 Classic, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/converse-550-classic-23-1/600/600",
+      "https://picsum.photos/seed/converse-550-classic-23-2/600/600",
+      "https://picsum.photos/seed/converse-550-classic-23-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 39,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 40,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 41,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 42,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 43,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 44,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 25,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p24",
+    "slug": "the-north-face-suede-classic-24",
+    "name": "The North Face Suede Classic #24",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c4",
+    "categorySlug": "bot-outdoor",
+    "price": 7350,
+    "description": "The North Face imzalı Suede Classic, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/the-north-face-suede-classic-24-1/600/600",
+      "https://picsum.photos/seed/the-north-face-suede-classic-24-2/600/600",
+      "https://picsum.photos/seed/the-north-face-suede-classic-24-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 39,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 40,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 41,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 42,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 43,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 44,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 28,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p25",
+    "slug": "nike-old-skool-25",
+    "name": "Nike Old Skool #25",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c5",
+    "categorySlug": "sweatshirt-hoodie",
+    "price": 765,
+    "originalPrice": 900,
+    "discountRate": 15,
+    "description": "Nike imzalı Old Skool, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/nike-old-skool-25-1/600/600",
+      "https://picsum.photos/seed/nike-old-skool-25-2/600/600",
+      "https://picsum.photos/seed/nike-old-skool-25-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 31,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p26",
+    "slug": "jordan-chuck-70-high-26",
+    "name": "Jordan Chuck 70 High #26",
+    "brandId": "b2",
+    "brandName": "Jordan",
+    "categoryId": "c6",
+    "categorySlug": "tisort",
+    "price": 1350,
+    "description": "Jordan imzalı Chuck 70 High, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/jordan-chuck-70-high-26-1/600/600",
+      "https://picsum.photos/seed/jordan-chuck-70-high-26-2/600/600",
+      "https://picsum.photos/seed/jordan-chuck-70-high-26-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "M",
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "L",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "XL",
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 34,
+    "isNew": false,
+    "isFeatured": true
+  },
+  {
+    "id": "p27",
+    "slug": "adidas-1996-retro-nuptse-27",
+    "name": "Adidas 1996 Retro Nuptse #27",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c7",
+    "categorySlug": "esofman-alti",
+    "price": 1800,
+    "description": "Adidas imzalı 1996 Retro Nuptse, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/adidas-1996-retro-nuptse-27-1/600/600",
+      "https://picsum.photos/seed/adidas-1996-retro-nuptse-27-2/600/600",
+      "https://picsum.photos/seed/adidas-1996-retro-nuptse-27-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "M",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "L",
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "XL",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 3.8,
+    "reviewCount": 37,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p28",
+    "slug": "new-balance-tech-fleece-28",
+    "name": "New Balance Tech Fleece #28",
+    "brandId": "b4",
+    "brandName": "New Balance",
+    "categoryId": "c8",
+    "categorySlug": "ceket-mont",
+    "price": 1913,
+    "originalPrice": 2250,
+    "discountRate": 15,
+    "description": "New Balance imzalı Tech Fleece, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/new-balance-tech-fleece-28-1/600/600",
+      "https://picsum.photos/seed/new-balance-tech-fleece-28-2/600/600",
+      "https://picsum.photos/seed/new-balance-tech-fleece-28-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "M",
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "L",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "XL",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      }
+    ],
+    "rating": 3.9,
+    "reviewCount": 40,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p29",
+    "slug": "puma-air-force-1-low-29",
+    "name": "Puma Air Force 1 Low #29",
+    "brandId": "b5",
+    "brandName": "Puma",
+    "categoryId": "c9",
+    "categorySlug": "canta",
+    "price": 2700,
+    "description": "Puma imzalı Air Force 1 Low, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/puma-air-force-1-low-29-1/600/600",
+      "https://picsum.photos/seed/puma-air-force-1-low-29-2/600/600",
+      "https://picsum.photos/seed/puma-air-force-1-low-29-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "M",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "L",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "XL",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 43,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p30",
+    "slug": "vans-dunk-low-retro-30",
+    "name": "Vans Dunk Low Retro #30",
+    "brandId": "b6",
+    "brandName": "Vans",
+    "categoryId": "c10",
+    "categorySlug": "sapka-aksesuar",
+    "price": 3150,
+    "description": "Vans imzalı Dunk Low Retro, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/vans-dunk-low-retro-30-1/600/600",
+      "https://picsum.photos/seed/vans-dunk-low-retro-30-2/600/600",
+      "https://picsum.photos/seed/vans-dunk-low-retro-30-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 46,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p31",
+    "slug": "converse-air-max-90-31",
+    "name": "Converse Air Max 90 #31",
+    "brandId": "b7",
+    "brandName": "Converse",
+    "categoryId": "c1",
+    "categorySlug": "sneaker",
+    "price": 5695,
+    "originalPrice": 6700,
+    "discountRate": 15,
+    "description": "Converse imzalı Air Max 90, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/converse-air-max-90-31-1/600/600",
+      "https://picsum.photos/seed/converse-air-max-90-31-2/600/600",
+      "https://picsum.photos/seed/converse-air-max-90-31-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 39,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 40,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 41,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 42,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 43,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 44,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 4,
+    "isNew": false,
+    "isFeatured": true
+  },
+  {
+    "id": "p32",
+    "slug": "the-north-face-air-jordan-1-mid-32",
+    "name": "The North Face Air Jordan 1 Mid #32",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c2",
+    "categorySlug": "basketbol-ayakkabisi",
+    "price": 7350,
+    "description": "The North Face imzalı Air Jordan 1 Mid, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/the-north-face-air-jordan-1-mid-32-1/600/600",
+      "https://picsum.photos/seed/the-north-face-air-jordan-1-mid-32-2/600/600",
+      "https://picsum.photos/seed/the-north-face-air-jordan-1-mid-32-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 39,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 40,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 41,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 42,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 43,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 44,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 7,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p33",
+    "slug": "nike-samba-og-33",
+    "name": "Nike Samba OG #33",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c3",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 2800,
+    "description": "Nike imzalı Samba OG, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/nike-samba-og-33-1/600/600",
+      "https://picsum.photos/seed/nike-samba-og-33-2/600/600",
+      "https://picsum.photos/seed/nike-samba-og-33-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 39,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 40,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 41,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 42,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 43,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 44,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 10,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p34",
+    "slug": "jordan-gazelle-indoor-34",
+    "name": "Jordan Gazelle Indoor #34",
+    "brandId": "b2",
+    "brandName": "Jordan",
+    "categoryId": "c4",
+    "categorySlug": "bot-outdoor",
+    "price": 2933,
+    "originalPrice": 3450,
+    "discountRate": 15,
+    "description": "Jordan imzalı Gazelle Indoor, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/jordan-gazelle-indoor-34-1/600/600",
+      "https://picsum.photos/seed/jordan-gazelle-indoor-34-2/600/600",
+      "https://picsum.photos/seed/jordan-gazelle-indoor-34-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 39,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 40,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 41,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 42,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 43,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 44,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 13,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p35",
+    "slug": "adidas-forum-low-35",
+    "name": "Adidas Forum Low #35",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c5",
+    "categorySlug": "sweatshirt-hoodie",
+    "price": 2700,
+    "description": "Adidas imzalı Forum Low, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/adidas-forum-low-35-1/600/600",
+      "https://picsum.photos/seed/adidas-forum-low-35-2/600/600",
+      "https://picsum.photos/seed/adidas-forum-low-35-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 16,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p36",
+    "slug": "new-balance-9060-suede-36",
+    "name": "New Balance 9060 Suede #36",
+    "brandId": "b4",
+    "brandName": "New Balance",
+    "categoryId": "c6",
+    "categorySlug": "tisort",
+    "price": 3150,
+    "description": "New Balance imzalı 9060 Suede, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/new-balance-9060-suede-36-1/600/600",
+      "https://picsum.photos/seed/new-balance-9060-suede-36-2/600/600",
+      "https://picsum.photos/seed/new-balance-9060-suede-36-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "M",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "L",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "XL",
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 19,
+    "isNew": false,
+    "isFeatured": true
+  },
+  {
+    "id": "p37",
+    "slug": "puma-550-classic-37",
+    "name": "Puma 550 Classic #37",
+    "brandId": "b5",
+    "brandName": "Puma",
+    "categoryId": "c7",
+    "categorySlug": "esofman-alti",
+    "price": 765,
+    "originalPrice": 900,
+    "discountRate": 15,
+    "description": "Puma imzalı 550 Classic, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/puma-550-classic-37-1/600/600",
+      "https://picsum.photos/seed/puma-550-classic-37-2/600/600",
+      "https://picsum.photos/seed/puma-550-classic-37-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "M",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "L",
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "XL",
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 22,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p38",
+    "slug": "vans-suede-classic-38",
+    "name": "Vans Suede Classic #38",
+    "brandId": "b6",
+    "brandName": "Vans",
+    "categoryId": "c8",
+    "categorySlug": "ceket-mont",
+    "price": 1350,
+    "description": "Vans imzalı Suede Classic, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/vans-suede-classic-38-1/600/600",
+      "https://picsum.photos/seed/vans-suede-classic-38-2/600/600",
+      "https://picsum.photos/seed/vans-suede-classic-38-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "M",
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "L",
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "XL",
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 25,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p39",
+    "slug": "converse-old-skool-39",
+    "name": "Converse Old Skool #39",
+    "brandId": "b7",
+    "brandName": "Converse",
+    "categoryId": "c9",
+    "categorySlug": "canta",
+    "price": 1800,
+    "description": "Converse imzalı Old Skool, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/converse-old-skool-39-1/600/600",
+      "https://picsum.photos/seed/converse-old-skool-39-2/600/600",
+      "https://picsum.photos/seed/converse-old-skool-39-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "M",
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "L",
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "XL",
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 28,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p40",
+    "slug": "the-north-face-chuck-70-high-40",
+    "name": "The North Face Chuck 70 High #40",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c10",
+    "categorySlug": "sapka-aksesuar",
+    "price": 1913,
+    "originalPrice": 2250,
+    "discountRate": 15,
+    "description": "The North Face imzalı Chuck 70 High, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/the-north-face-chuck-70-high-40-1/600/600",
+      "https://picsum.photos/seed/the-north-face-chuck-70-high-40-2/600/600",
+      "https://picsum.photos/seed/the-north-face-chuck-70-high-40-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 3.8,
+    "reviewCount": 31,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p41",
+    "slug": "nike-1996-retro-nuptse-41",
+    "name": "Nike 1996 Retro Nuptse #41",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c1",
+    "categorySlug": "sneaker",
+    "price": 2800,
+    "description": "Nike imzalı 1996 Retro Nuptse, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/nike-1996-retro-nuptse-41-1/600/600",
+      "https://picsum.photos/seed/nike-1996-retro-nuptse-41-2/600/600",
+      "https://picsum.photos/seed/nike-1996-retro-nuptse-41-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 39,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 40,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 41,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 42,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 43,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 44,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 3.9,
+    "reviewCount": 34,
+    "isNew": false,
+    "isFeatured": true
+  },
+  {
+    "id": "p42",
+    "slug": "jordan-tech-fleece-42",
+    "name": "Jordan Tech Fleece #42",
+    "brandId": "b2",
+    "brandName": "Jordan",
+    "categoryId": "c2",
+    "categorySlug": "basketbol-ayakkabisi",
+    "price": 3450,
+    "description": "Jordan imzalı Tech Fleece, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/jordan-tech-fleece-42-1/600/600",
+      "https://picsum.photos/seed/jordan-tech-fleece-42-2/600/600",
+      "https://picsum.photos/seed/jordan-tech-fleece-42-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 39,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 40,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 41,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 42,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 43,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 44,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 37,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p43",
+    "slug": "adidas-air-force-1-low-43",
+    "name": "Adidas Air Force 1 Low #43",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c3",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 3485,
+    "originalPrice": 4100,
+    "discountRate": 15,
+    "description": "Adidas imzalı Air Force 1 Low, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/adidas-air-force-1-low-43-1/600/600",
+      "https://picsum.photos/seed/adidas-air-force-1-low-43-2/600/600",
+      "https://picsum.photos/seed/adidas-air-force-1-low-43-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 39,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 40,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 41,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 42,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 43,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 44,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 40,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p44",
+    "slug": "new-balance-dunk-low-retro-44",
+    "name": "New Balance Dunk Low Retro #44",
+    "brandId": "b4",
+    "brandName": "New Balance",
+    "categoryId": "c4",
+    "categorySlug": "bot-outdoor",
+    "price": 4750,
+    "description": "New Balance imzalı Dunk Low Retro, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/new-balance-dunk-low-retro-44-1/600/600",
+      "https://picsum.photos/seed/new-balance-dunk-low-retro-44-2/600/600",
+      "https://picsum.photos/seed/new-balance-dunk-low-retro-44-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 39,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 40,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 41,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 42,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 43,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 44,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 43,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p45",
+    "slug": "puma-air-max-90-45",
+    "name": "Puma Air Max 90 #45",
+    "brandId": "b5",
+    "brandName": "Puma",
+    "categoryId": "c5",
+    "categorySlug": "sweatshirt-hoodie",
+    "price": 1800,
+    "description": "Puma imzalı Air Max 90, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/puma-air-max-90-45-1/600/600",
+      "https://picsum.photos/seed/puma-air-max-90-45-2/600/600",
+      "https://picsum.photos/seed/puma-air-max-90-45-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 46,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p46",
+    "slug": "vans-air-jordan-1-mid-46",
+    "name": "Vans Air Jordan 1 Mid #46",
+    "brandId": "b6",
+    "brandName": "Vans",
+    "categoryId": "c6",
+    "categorySlug": "tisort",
+    "price": 1913,
+    "originalPrice": 2250,
+    "discountRate": 15,
+    "description": "Vans imzalı Air Jordan 1 Mid, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/vans-air-jordan-1-mid-46-1/600/600",
+      "https://picsum.photos/seed/vans-air-jordan-1-mid-46-2/600/600",
+      "https://picsum.photos/seed/vans-air-jordan-1-mid-46-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "M",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "L",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "XL",
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 4,
+    "isNew": false,
+    "isFeatured": true
+  },
+  {
+    "id": "p47",
+    "slug": "converse-samba-og-47",
+    "name": "Converse Samba OG #47",
+    "brandId": "b7",
+    "brandName": "Converse",
+    "categoryId": "c7",
+    "categorySlug": "esofman-alti",
+    "price": 2700,
+    "description": "Converse imzalı Samba OG, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/converse-samba-og-47-1/600/600",
+      "https://picsum.photos/seed/converse-samba-og-47-2/600/600",
+      "https://picsum.photos/seed/converse-samba-og-47-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "M",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "L",
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "XL",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 7,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p48",
+    "slug": "the-north-face-gazelle-indoor-48",
+    "name": "The North Face Gazelle Indoor #48",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c8",
+    "categorySlug": "ceket-mont",
+    "price": 3150,
+    "description": "The North Face imzalı Gazelle Indoor, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/the-north-face-gazelle-indoor-48-1/600/600",
+      "https://picsum.photos/seed/the-north-face-gazelle-indoor-48-2/600/600",
+      "https://picsum.photos/seed/the-north-face-gazelle-indoor-48-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "M",
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "L",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "XL",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 10,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p49",
+    "slug": "nike-forum-low-49",
+    "name": "Nike Forum Low #49",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c9",
+    "categorySlug": "canta",
+    "price": 765,
+    "originalPrice": 900,
+    "discountRate": 15,
+    "description": "Nike imzalı Forum Low, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/nike-forum-low-49-1/600/600",
+      "https://picsum.photos/seed/nike-forum-low-49-2/600/600",
+      "https://picsum.photos/seed/nike-forum-low-49-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "M",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "L",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "XL",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 13,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p50",
+    "slug": "jordan-9060-suede-50",
+    "name": "Jordan 9060 Suede #50",
+    "brandId": "b2",
+    "brandName": "Jordan",
+    "categoryId": "c10",
+    "categorySlug": "sapka-aksesuar",
+    "price": 1350,
+    "description": "Jordan imzalı 9060 Suede, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/jordan-9060-suede-50-1/600/600",
+      "https://picsum.photos/seed/jordan-9060-suede-50-2/600/600",
+      "https://picsum.photos/seed/jordan-9060-suede-50-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 16,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p51",
+    "slug": "adidas-550-classic-51",
+    "name": "Adidas 550 Classic #51",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c1",
+    "categorySlug": "sneaker",
+    "price": 4100,
+    "description": "Adidas imzalı 550 Classic, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/adidas-550-classic-51-1/600/600",
+      "https://picsum.photos/seed/adidas-550-classic-51-2/600/600",
+      "https://picsum.photos/seed/adidas-550-classic-51-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 39,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 40,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 41,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 42,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 43,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 44,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 19,
+    "isNew": false,
+    "isFeatured": true
+  },
+  {
+    "id": "p52",
+    "slug": "new-balance-suede-classic-52",
+    "name": "New Balance Suede Classic #52",
+    "brandId": "b4",
+    "brandName": "New Balance",
+    "categoryId": "c2",
+    "categorySlug": "basketbol-ayakkabisi",
+    "price": 4038,
+    "originalPrice": 4750,
+    "discountRate": 15,
+    "description": "New Balance imzalı Suede Classic, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/new-balance-suede-classic-52-1/600/600",
+      "https://picsum.photos/seed/new-balance-suede-classic-52-2/600/600",
+      "https://picsum.photos/seed/new-balance-suede-classic-52-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 39,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 40,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 41,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 42,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 43,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 44,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 22,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p53",
+    "slug": "puma-old-skool-53",
+    "name": "Puma Old Skool #53",
+    "brandId": "b5",
+    "brandName": "Puma",
+    "categoryId": "c3",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 5400,
+    "description": "Puma imzalı Old Skool, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/puma-old-skool-53-1/600/600",
+      "https://picsum.photos/seed/puma-old-skool-53-2/600/600",
+      "https://picsum.photos/seed/puma-old-skool-53-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 39,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 40,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 41,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 42,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 43,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 44,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 3.8,
+    "reviewCount": 25,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p54",
+    "slug": "vans-chuck-70-high-54",
+    "name": "Vans Chuck 70 High #54",
+    "brandId": "b6",
+    "brandName": "Vans",
+    "categoryId": "c4",
+    "categorySlug": "bot-outdoor",
+    "price": 6050,
+    "description": "Vans imzalı Chuck 70 High, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/vans-chuck-70-high-54-1/600/600",
+      "https://picsum.photos/seed/vans-chuck-70-high-54-2/600/600",
+      "https://picsum.photos/seed/vans-chuck-70-high-54-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 39,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 40,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 41,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 42,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 43,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 44,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 3.9,
+    "reviewCount": 28,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p55",
+    "slug": "converse-1996-retro-nuptse-55",
+    "name": "Converse 1996 Retro Nuptse #55",
+    "brandId": "b7",
+    "brandName": "Converse",
+    "categoryId": "c5",
+    "categorySlug": "sweatshirt-hoodie",
+    "price": 765,
+    "originalPrice": 900,
+    "discountRate": 15,
+    "description": "Converse imzalı 1996 Retro Nuptse, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/converse-1996-retro-nuptse-55-1/600/600",
+      "https://picsum.photos/seed/converse-1996-retro-nuptse-55-2/600/600",
+      "https://picsum.photos/seed/converse-1996-retro-nuptse-55-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 31,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p56",
+    "slug": "the-north-face-tech-fleece-56",
+    "name": "The North Face Tech Fleece #56",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c6",
+    "categorySlug": "tisort",
+    "price": 1350,
+    "description": "The North Face imzalı Tech Fleece, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/the-north-face-tech-fleece-56-1/600/600",
+      "https://picsum.photos/seed/the-north-face-tech-fleece-56-2/600/600",
+      "https://picsum.photos/seed/the-north-face-tech-fleece-56-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "M",
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "L",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "XL",
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 34,
+    "isNew": false,
+    "isFeatured": true
+  },
+  {
+    "id": "p57",
+    "slug": "nike-air-force-1-low-57",
+    "name": "Nike Air Force 1 Low #57",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c7",
+    "categorySlug": "esofman-alti",
+    "price": 1800,
+    "description": "Nike imzalı Air Force 1 Low, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/nike-air-force-1-low-57-1/600/600",
+      "https://picsum.photos/seed/nike-air-force-1-low-57-2/600/600",
+      "https://picsum.photos/seed/nike-air-force-1-low-57-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "M",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "L",
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "XL",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 37,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p58",
+    "slug": "jordan-dunk-low-retro-58",
+    "name": "Jordan Dunk Low Retro #58",
+    "brandId": "b2",
+    "brandName": "Jordan",
+    "categoryId": "c8",
+    "categorySlug": "ceket-mont",
+    "price": 1913,
+    "originalPrice": 2250,
+    "discountRate": 15,
+    "description": "Jordan imzalı Dunk Low Retro, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/jordan-dunk-low-retro-58-1/600/600",
+      "https://picsum.photos/seed/jordan-dunk-low-retro-58-2/600/600",
+      "https://picsum.photos/seed/jordan-dunk-low-retro-58-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "M",
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "L",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "XL",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 40,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p59",
+    "slug": "adidas-air-max-90-59",
+    "name": "Adidas Air Max 90 #59",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c9",
+    "categorySlug": "canta",
+    "price": 2700,
+    "description": "Adidas imzalı Air Max 90, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/adidas-air-max-90-59-1/600/600",
+      "https://picsum.photos/seed/adidas-air-max-90-59-2/600/600",
+      "https://picsum.photos/seed/adidas-air-max-90-59-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "M",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "L",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "XL",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 43,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p60",
+    "slug": "new-balance-air-jordan-1-mid-60",
+    "name": "New Balance Air Jordan 1 Mid #60",
+    "brandId": "b4",
+    "brandName": "New Balance",
+    "categoryId": "c10",
+    "categorySlug": "sapka-aksesuar",
+    "price": 3150,
+    "description": "New Balance imzalı Air Jordan 1 Mid, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/new-balance-air-jordan-1-mid-60-1/600/600",
+      "https://picsum.photos/seed/new-balance-air-jordan-1-mid-60-2/600/600",
+      "https://picsum.photos/seed/new-balance-air-jordan-1-mid-60-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 46,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p61",
+    "slug": "puma-samba-og-61",
+    "name": "Puma Samba OG #61",
+    "brandId": "b5",
+    "brandName": "Puma",
+    "categoryId": "c1",
+    "categorySlug": "sneaker",
+    "price": 4590,
+    "originalPrice": 5400,
+    "discountRate": 15,
+    "description": "Puma imzalı Samba OG, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/puma-samba-og-61-1/600/600",
+      "https://picsum.photos/seed/puma-samba-og-61-2/600/600",
+      "https://picsum.photos/seed/puma-samba-og-61-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 39,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 40,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 41,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 42,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 43,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 44,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 4,
+    "isNew": false,
+    "isFeatured": true
+  },
+  {
+    "id": "p62",
+    "slug": "vans-gazelle-indoor-62",
+    "name": "Vans Gazelle Indoor #62",
+    "brandId": "b6",
+    "brandName": "Vans",
+    "categoryId": "c2",
+    "categorySlug": "basketbol-ayakkabisi",
+    "price": 6050,
+    "description": "Vans imzalı Gazelle Indoor, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/vans-gazelle-indoor-62-1/600/600",
+      "https://picsum.photos/seed/vans-gazelle-indoor-62-2/600/600",
+      "https://picsum.photos/seed/vans-gazelle-indoor-62-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 39,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 40,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 41,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 42,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 43,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 44,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 7,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p63",
+    "slug": "converse-forum-low-63",
+    "name": "Converse Forum Low #63",
+    "brandId": "b7",
+    "brandName": "Converse",
+    "categoryId": "c3",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 6700,
+    "description": "Converse imzalı Forum Low, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/converse-forum-low-63-1/600/600",
+      "https://picsum.photos/seed/converse-forum-low-63-2/600/600",
+      "https://picsum.photos/seed/converse-forum-low-63-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 39,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 40,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 41,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 42,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 43,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 44,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 10,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p64",
+    "slug": "the-north-face-9060-suede-64",
+    "name": "The North Face 9060 Suede #64",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c4",
+    "categorySlug": "bot-outdoor",
+    "price": 6248,
+    "originalPrice": 7350,
+    "discountRate": 15,
+    "description": "The North Face imzalı 9060 Suede, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/the-north-face-9060-suede-64-1/600/600",
+      "https://picsum.photos/seed/the-north-face-9060-suede-64-2/600/600",
+      "https://picsum.photos/seed/the-north-face-9060-suede-64-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 39,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 40,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 41,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 42,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 43,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 44,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 13,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p65",
+    "slug": "nike-550-classic-65",
+    "name": "Nike 550 Classic #65",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c5",
+    "categorySlug": "sweatshirt-hoodie",
+    "price": 2700,
+    "description": "Nike imzalı 550 Classic, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/nike-550-classic-65-1/600/600",
+      "https://picsum.photos/seed/nike-550-classic-65-2/600/600",
+      "https://picsum.photos/seed/nike-550-classic-65-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 16,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p66",
+    "slug": "jordan-suede-classic-66",
+    "name": "Jordan Suede Classic #66",
+    "brandId": "b2",
+    "brandName": "Jordan",
+    "categoryId": "c6",
+    "categorySlug": "tisort",
+    "price": 3150,
+    "description": "Jordan imzalı Suede Classic, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/jordan-suede-classic-66-1/600/600",
+      "https://picsum.photos/seed/jordan-suede-classic-66-2/600/600",
+      "https://picsum.photos/seed/jordan-suede-classic-66-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "M",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "L",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "XL",
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 3.8,
+    "reviewCount": 19,
+    "isNew": false,
+    "isFeatured": true
+  },
+  {
+    "id": "p67",
+    "slug": "adidas-old-skool-67",
+    "name": "Adidas Old Skool #67",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c7",
+    "categorySlug": "esofman-alti",
+    "price": 765,
+    "originalPrice": 900,
+    "discountRate": 15,
+    "description": "Adidas imzalı Old Skool, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/adidas-old-skool-67-1/600/600",
+      "https://picsum.photos/seed/adidas-old-skool-67-2/600/600",
+      "https://picsum.photos/seed/adidas-old-skool-67-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "M",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "L",
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "XL",
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 3.9,
+    "reviewCount": 22,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p68",
+    "slug": "new-balance-chuck-70-high-68",
+    "name": "New Balance Chuck 70 High #68",
+    "brandId": "b4",
+    "brandName": "New Balance",
+    "categoryId": "c8",
+    "categorySlug": "ceket-mont",
+    "price": 1350,
+    "description": "New Balance imzalı Chuck 70 High, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/new-balance-chuck-70-high-68-1/600/600",
+      "https://picsum.photos/seed/new-balance-chuck-70-high-68-2/600/600",
+      "https://picsum.photos/seed/new-balance-chuck-70-high-68-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "M",
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "L",
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "XL",
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 25,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p69",
+    "slug": "puma-1996-retro-nuptse-69",
+    "name": "Puma 1996 Retro Nuptse #69",
+    "brandId": "b5",
+    "brandName": "Puma",
+    "categoryId": "c9",
+    "categorySlug": "canta",
+    "price": 1800,
+    "description": "Puma imzalı 1996 Retro Nuptse, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/puma-1996-retro-nuptse-69-1/600/600",
+      "https://picsum.photos/seed/puma-1996-retro-nuptse-69-2/600/600",
+      "https://picsum.photos/seed/puma-1996-retro-nuptse-69-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "M",
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "L",
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "XL",
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 28,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p70",
+    "slug": "vans-tech-fleece-70",
+    "name": "Vans Tech Fleece #70",
+    "brandId": "b6",
+    "brandName": "Vans",
+    "categoryId": "c10",
+    "categorySlug": "sapka-aksesuar",
+    "price": 1913,
+    "originalPrice": 2250,
+    "discountRate": 15,
+    "description": "Vans imzalı Tech Fleece, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/vans-tech-fleece-70-1/600/600",
+      "https://picsum.photos/seed/vans-tech-fleece-70-2/600/600",
+      "https://picsum.photos/seed/vans-tech-fleece-70-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 31,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p71",
+    "slug": "converse-air-force-1-low-71",
+    "name": "Converse Air Force 1 Low #71",
+    "brandId": "b7",
+    "brandName": "Converse",
+    "categoryId": "c1",
+    "categorySlug": "sneaker",
+    "price": 6700,
+    "description": "Converse imzalı Air Force 1 Low, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/converse-air-force-1-low-71-1/600/600",
+      "https://picsum.photos/seed/converse-air-force-1-low-71-2/600/600",
+      "https://picsum.photos/seed/converse-air-force-1-low-71-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 39,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 40,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 41,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 42,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 43,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 44,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 34,
+    "isNew": false,
+    "isFeatured": true
+  },
+  {
+    "id": "p72",
+    "slug": "the-north-face-dunk-low-retro-72",
+    "name": "The North Face Dunk Low Retro #72",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c2",
+    "categorySlug": "basketbol-ayakkabisi",
+    "price": 7350,
+    "description": "The North Face imzalı Dunk Low Retro, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/the-north-face-dunk-low-retro-72-1/600/600",
+      "https://picsum.photos/seed/the-north-face-dunk-low-retro-72-2/600/600",
+      "https://picsum.photos/seed/the-north-face-dunk-low-retro-72-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 39,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 40,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 41,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 42,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 43,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 44,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 37,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p73",
+    "slug": "nike-air-max-90-73",
+    "name": "Nike Air Max 90 #73",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c3",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 2380,
+    "originalPrice": 2800,
+    "discountRate": 15,
+    "description": "Nike imzalı Air Max 90, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/nike-air-max-90-73-1/600/600",
+      "https://picsum.photos/seed/nike-air-max-90-73-2/600/600",
+      "https://picsum.photos/seed/nike-air-max-90-73-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 39,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 40,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 41,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 42,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 43,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 44,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 40,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p74",
+    "slug": "jordan-air-jordan-1-mid-74",
+    "name": "Jordan Air Jordan 1 Mid #74",
+    "brandId": "b2",
+    "brandName": "Jordan",
+    "categoryId": "c4",
+    "categorySlug": "bot-outdoor",
+    "price": 3450,
+    "description": "Jordan imzalı Air Jordan 1 Mid, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/jordan-air-jordan-1-mid-74-1/600/600",
+      "https://picsum.photos/seed/jordan-air-jordan-1-mid-74-2/600/600",
+      "https://picsum.photos/seed/jordan-air-jordan-1-mid-74-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 39,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 40,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 41,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 42,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 43,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 44,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 43,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p75",
+    "slug": "adidas-samba-og-75",
+    "name": "Adidas Samba OG #75",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c5",
+    "categorySlug": "sweatshirt-hoodie",
+    "price": 1800,
+    "description": "Adidas imzalı Samba OG, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/adidas-samba-og-75-1/600/600",
+      "https://picsum.photos/seed/adidas-samba-og-75-2/600/600",
+      "https://picsum.photos/seed/adidas-samba-og-75-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 46,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p76",
+    "slug": "new-balance-gazelle-indoor-76",
+    "name": "New Balance Gazelle Indoor #76",
+    "brandId": "b4",
+    "brandName": "New Balance",
+    "categoryId": "c6",
+    "categorySlug": "tisort",
+    "price": 1913,
+    "originalPrice": 2250,
+    "discountRate": 15,
+    "description": "New Balance imzalı Gazelle Indoor, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/new-balance-gazelle-indoor-76-1/600/600",
+      "https://picsum.photos/seed/new-balance-gazelle-indoor-76-2/600/600",
+      "https://picsum.photos/seed/new-balance-gazelle-indoor-76-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "M",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "L",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "XL",
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 4,
+    "isNew": false,
+    "isFeatured": true
+  },
+  {
+    "id": "p77",
+    "slug": "puma-forum-low-77",
+    "name": "Puma Forum Low #77",
+    "brandId": "b5",
+    "brandName": "Puma",
+    "categoryId": "c7",
+    "categorySlug": "esofman-alti",
+    "price": 2700,
+    "description": "Puma imzalı Forum Low, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/puma-forum-low-77-1/600/600",
+      "https://picsum.photos/seed/puma-forum-low-77-2/600/600",
+      "https://picsum.photos/seed/puma-forum-low-77-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "M",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "L",
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "XL",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 7,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p78",
+    "slug": "vans-9060-suede-78",
+    "name": "Vans 9060 Suede #78",
+    "brandId": "b6",
+    "brandName": "Vans",
+    "categoryId": "c8",
+    "categorySlug": "ceket-mont",
+    "price": 3150,
+    "description": "Vans imzalı 9060 Suede, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/vans-9060-suede-78-1/600/600",
+      "https://picsum.photos/seed/vans-9060-suede-78-2/600/600",
+      "https://picsum.photos/seed/vans-9060-suede-78-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "M",
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "L",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "XL",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 10,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p79",
+    "slug": "converse-550-classic-79",
+    "name": "Converse 550 Classic #79",
+    "brandId": "b7",
+    "brandName": "Converse",
+    "categoryId": "c9",
+    "categorySlug": "canta",
+    "price": 765,
+    "originalPrice": 900,
+    "discountRate": 15,
+    "description": "Converse imzalı 550 Classic, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/converse-550-classic-79-1/600/600",
+      "https://picsum.photos/seed/converse-550-classic-79-2/600/600",
+      "https://picsum.photos/seed/converse-550-classic-79-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "M",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "L",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "XL",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 3.8,
+    "reviewCount": 13,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p80",
+    "slug": "the-north-face-suede-classic-80",
+    "name": "The North Face Suede Classic #80",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c10",
+    "categorySlug": "sapka-aksesuar",
+    "price": 1350,
+    "description": "The North Face imzalı Suede Classic, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/the-north-face-suede-classic-80-1/600/600",
+      "https://picsum.photos/seed/the-north-face-suede-classic-80-2/600/600",
+      "https://picsum.photos/seed/the-north-face-suede-classic-80-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 3.9,
+    "reviewCount": 16,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p81",
+    "slug": "nike-old-skool-81",
+    "name": "Nike Old Skool #81",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c1",
+    "categorySlug": "sneaker",
+    "price": 2800,
+    "description": "Nike imzalı Old Skool, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/nike-old-skool-81-1/600/600",
+      "https://picsum.photos/seed/nike-old-skool-81-2/600/600",
+      "https://picsum.photos/seed/nike-old-skool-81-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 39,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 40,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 41,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 42,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 43,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 44,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 19,
+    "isNew": false,
+    "isFeatured": true
+  },
+  {
+    "id": "p82",
+    "slug": "jordan-chuck-70-high-82",
+    "name": "Jordan Chuck 70 High #82",
+    "brandId": "b2",
+    "brandName": "Jordan",
+    "categoryId": "c2",
+    "categorySlug": "basketbol-ayakkabisi",
+    "price": 2933,
+    "originalPrice": 3450,
+    "discountRate": 15,
+    "description": "Jordan imzalı Chuck 70 High, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/jordan-chuck-70-high-82-1/600/600",
+      "https://picsum.photos/seed/jordan-chuck-70-high-82-2/600/600",
+      "https://picsum.photos/seed/jordan-chuck-70-high-82-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 39,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 40,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 41,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 42,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 43,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 44,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 22,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p83",
+    "slug": "adidas-1996-retro-nuptse-83",
+    "name": "Adidas 1996 Retro Nuptse #83",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c3",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 4100,
+    "description": "Adidas imzalı 1996 Retro Nuptse, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/adidas-1996-retro-nuptse-83-1/600/600",
+      "https://picsum.photos/seed/adidas-1996-retro-nuptse-83-2/600/600",
+      "https://picsum.photos/seed/adidas-1996-retro-nuptse-83-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 39,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 40,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 41,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 42,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 43,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 44,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 25,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p84",
+    "slug": "new-balance-tech-fleece-84",
+    "name": "New Balance Tech Fleece #84",
+    "brandId": "b4",
+    "brandName": "New Balance",
+    "categoryId": "c4",
+    "categorySlug": "bot-outdoor",
+    "price": 4750,
+    "description": "New Balance imzalı Tech Fleece, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/new-balance-tech-fleece-84-1/600/600",
+      "https://picsum.photos/seed/new-balance-tech-fleece-84-2/600/600",
+      "https://picsum.photos/seed/new-balance-tech-fleece-84-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 39,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 40,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 41,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 42,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 43,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 44,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 28,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p85",
+    "slug": "puma-air-force-1-low-85",
+    "name": "Puma Air Force 1 Low #85",
+    "brandId": "b5",
+    "brandName": "Puma",
+    "categoryId": "c5",
+    "categorySlug": "sweatshirt-hoodie",
+    "price": 765,
+    "originalPrice": 900,
+    "discountRate": 15,
+    "description": "Puma imzalı Air Force 1 Low, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/puma-air-force-1-low-85-1/600/600",
+      "https://picsum.photos/seed/puma-air-force-1-low-85-2/600/600",
+      "https://picsum.photos/seed/puma-air-force-1-low-85-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 31,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p86",
+    "slug": "vans-dunk-low-retro-86",
+    "name": "Vans Dunk Low Retro #86",
+    "brandId": "b6",
+    "brandName": "Vans",
+    "categoryId": "c6",
+    "categorySlug": "tisort",
+    "price": 1350,
+    "description": "Vans imzalı Dunk Low Retro, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/vans-dunk-low-retro-86-1/600/600",
+      "https://picsum.photos/seed/vans-dunk-low-retro-86-2/600/600",
+      "https://picsum.photos/seed/vans-dunk-low-retro-86-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "M",
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "L",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "XL",
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 34,
+    "isNew": false,
+    "isFeatured": true
+  },
+  {
+    "id": "p87",
+    "slug": "converse-air-max-90-87",
+    "name": "Converse Air Max 90 #87",
+    "brandId": "b7",
+    "brandName": "Converse",
+    "categoryId": "c7",
+    "categorySlug": "esofman-alti",
+    "price": 1800,
+    "description": "Converse imzalı Air Max 90, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/converse-air-max-90-87-1/600/600",
+      "https://picsum.photos/seed/converse-air-max-90-87-2/600/600",
+      "https://picsum.photos/seed/converse-air-max-90-87-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "M",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "L",
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "XL",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 37,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p88",
+    "slug": "the-north-face-air-jordan-1-mid-88",
+    "name": "The North Face Air Jordan 1 Mid #88",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c8",
+    "categorySlug": "ceket-mont",
+    "price": 1913,
+    "originalPrice": 2250,
+    "discountRate": 15,
+    "description": "The North Face imzalı Air Jordan 1 Mid, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/the-north-face-air-jordan-1-mid-88-1/600/600",
+      "https://picsum.photos/seed/the-north-face-air-jordan-1-mid-88-2/600/600",
+      "https://picsum.photos/seed/the-north-face-air-jordan-1-mid-88-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "M",
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "L",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "XL",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 40,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p89",
+    "slug": "nike-samba-og-89",
+    "name": "Nike Samba OG #89",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c9",
+    "categorySlug": "canta",
+    "price": 2700,
+    "description": "Nike imzalı Samba OG, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/nike-samba-og-89-1/600/600",
+      "https://picsum.photos/seed/nike-samba-og-89-2/600/600",
+      "https://picsum.photos/seed/nike-samba-og-89-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "M",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "L",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "XL",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 43,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p90",
+    "slug": "jordan-gazelle-indoor-90",
+    "name": "Jordan Gazelle Indoor #90",
+    "brandId": "b2",
+    "brandName": "Jordan",
+    "categoryId": "c10",
+    "categorySlug": "sapka-aksesuar",
+    "price": 3150,
+    "description": "Jordan imzalı Gazelle Indoor, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/jordan-gazelle-indoor-90-1/600/600",
+      "https://picsum.photos/seed/jordan-gazelle-indoor-90-2/600/600",
+      "https://picsum.photos/seed/jordan-gazelle-indoor-90-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 46,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p91",
+    "slug": "adidas-forum-low-91",
+    "name": "Adidas Forum Low #91",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c1",
+    "categorySlug": "sneaker",
+    "price": 3485,
+    "originalPrice": 4100,
+    "discountRate": 15,
+    "description": "Adidas imzalı Forum Low, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/adidas-forum-low-91-1/600/600",
+      "https://picsum.photos/seed/adidas-forum-low-91-2/600/600",
+      "https://picsum.photos/seed/adidas-forum-low-91-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 39,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 40,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 41,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 42,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 43,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 44,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 4,
+    "isNew": false,
+    "isFeatured": true
+  },
+  {
+    "id": "p92",
+    "slug": "new-balance-9060-suede-92",
+    "name": "New Balance 9060 Suede #92",
+    "brandId": "b4",
+    "brandName": "New Balance",
+    "categoryId": "c2",
+    "categorySlug": "basketbol-ayakkabisi",
+    "price": 4750,
+    "description": "New Balance imzalı 9060 Suede, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/new-balance-9060-suede-92-1/600/600",
+      "https://picsum.photos/seed/new-balance-9060-suede-92-2/600/600",
+      "https://picsum.photos/seed/new-balance-9060-suede-92-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 39,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 40,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 41,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 42,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 43,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 44,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 3.8,
+    "reviewCount": 7,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p93",
+    "slug": "puma-550-classic-93",
+    "name": "Puma 550 Classic #93",
+    "brandId": "b5",
+    "brandName": "Puma",
+    "categoryId": "c3",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 5400,
+    "description": "Puma imzalı 550 Classic, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/puma-550-classic-93-1/600/600",
+      "https://picsum.photos/seed/puma-550-classic-93-2/600/600",
+      "https://picsum.photos/seed/puma-550-classic-93-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 39,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 40,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 41,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 42,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 43,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 44,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 3.9,
+    "reviewCount": 10,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p94",
+    "slug": "vans-suede-classic-94",
+    "name": "Vans Suede Classic #94",
+    "brandId": "b6",
+    "brandName": "Vans",
+    "categoryId": "c4",
+    "categorySlug": "bot-outdoor",
+    "price": 5143,
+    "originalPrice": 6050,
+    "discountRate": 15,
+    "description": "Vans imzalı Suede Classic, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/vans-suede-classic-94-1/600/600",
+      "https://picsum.photos/seed/vans-suede-classic-94-2/600/600",
+      "https://picsum.photos/seed/vans-suede-classic-94-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 39,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 40,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 41,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 42,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 43,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 44,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 13,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p95",
+    "slug": "converse-old-skool-95",
+    "name": "Converse Old Skool #95",
+    "brandId": "b7",
+    "brandName": "Converse",
+    "categoryId": "c5",
+    "categorySlug": "sweatshirt-hoodie",
+    "price": 2700,
+    "description": "Converse imzalı Old Skool, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/converse-old-skool-95-1/600/600",
+      "https://picsum.photos/seed/converse-old-skool-95-2/600/600",
+      "https://picsum.photos/seed/converse-old-skool-95-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 16,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p96",
+    "slug": "the-north-face-chuck-70-high-96",
+    "name": "The North Face Chuck 70 High #96",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c6",
+    "categorySlug": "tisort",
+    "price": 3150,
+    "description": "The North Face imzalı Chuck 70 High, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/the-north-face-chuck-70-high-96-1/600/600",
+      "https://picsum.photos/seed/the-north-face-chuck-70-high-96-2/600/600",
+      "https://picsum.photos/seed/the-north-face-chuck-70-high-96-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "M",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "L",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "XL",
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 19,
+    "isNew": false,
+    "isFeatured": true
+  },
+  {
+    "id": "p97",
+    "slug": "nike-1996-retro-nuptse-97",
+    "name": "Nike 1996 Retro Nuptse #97",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c7",
+    "categorySlug": "esofman-alti",
+    "price": 765,
+    "originalPrice": 900,
+    "discountRate": 15,
+    "description": "Nike imzalı 1996 Retro Nuptse, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/nike-1996-retro-nuptse-97-1/600/600",
+      "https://picsum.photos/seed/nike-1996-retro-nuptse-97-2/600/600",
+      "https://picsum.photos/seed/nike-1996-retro-nuptse-97-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "M",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "L",
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "XL",
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 22,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p98",
+    "slug": "jordan-tech-fleece-98",
+    "name": "Jordan Tech Fleece #98",
+    "brandId": "b2",
+    "brandName": "Jordan",
+    "categoryId": "c8",
+    "categorySlug": "ceket-mont",
+    "price": 1350,
+    "description": "Jordan imzalı Tech Fleece, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/jordan-tech-fleece-98-1/600/600",
+      "https://picsum.photos/seed/jordan-tech-fleece-98-2/600/600",
+      "https://picsum.photos/seed/jordan-tech-fleece-98-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "M",
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "L",
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "XL",
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 25,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p99",
+    "slug": "adidas-air-force-1-low-99",
+    "name": "Adidas Air Force 1 Low #99",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c9",
+    "categorySlug": "canta",
+    "price": 1800,
+    "description": "Adidas imzalı Air Force 1 Low, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/adidas-air-force-1-low-99-1/600/600",
+      "https://picsum.photos/seed/adidas-air-force-1-low-99-2/600/600",
+      "https://picsum.photos/seed/adidas-air-force-1-low-99-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "M",
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "L",
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "XL",
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 28,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p100",
+    "slug": "new-balance-dunk-low-retro-100",
+    "name": "New Balance Dunk Low Retro #100",
+    "brandId": "b4",
+    "brandName": "New Balance",
+    "categoryId": "c10",
+    "categorySlug": "sapka-aksesuar",
+    "price": 1913,
+    "originalPrice": 2250,
+    "discountRate": 15,
+    "description": "New Balance imzalı Dunk Low Retro, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/new-balance-dunk-low-retro-100-1/600/600",
+      "https://picsum.photos/seed/new-balance-dunk-low-retro-100-2/600/600",
+      "https://picsum.photos/seed/new-balance-dunk-low-retro-100-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 31,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p101",
+    "slug": "puma-air-max-90-101",
+    "name": "Puma Air Max 90 #101",
+    "brandId": "b5",
+    "brandName": "Puma",
+    "categoryId": "c1",
+    "categorySlug": "sneaker",
+    "price": 5400,
+    "description": "Puma imzalı Air Max 90, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/puma-air-max-90-101-1/600/600",
+      "https://picsum.photos/seed/puma-air-max-90-101-2/600/600",
+      "https://picsum.photos/seed/puma-air-max-90-101-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 39,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 40,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 41,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 42,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 43,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 44,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 34,
+    "isNew": false,
+    "isFeatured": true
+  },
+  {
+    "id": "p102",
+    "slug": "vans-air-jordan-1-mid-102",
+    "name": "Vans Air Jordan 1 Mid #102",
+    "brandId": "b6",
+    "brandName": "Vans",
+    "categoryId": "c2",
+    "categorySlug": "basketbol-ayakkabisi",
+    "price": 6050,
+    "description": "Vans imzalı Air Jordan 1 Mid, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/vans-air-jordan-1-mid-102-1/600/600",
+      "https://picsum.photos/seed/vans-air-jordan-1-mid-102-2/600/600",
+      "https://picsum.photos/seed/vans-air-jordan-1-mid-102-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 39,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 40,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 41,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 42,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 43,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 44,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 37,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p103",
+    "slug": "converse-samba-og-103",
+    "name": "Converse Samba OG #103",
+    "brandId": "b7",
+    "brandName": "Converse",
+    "categoryId": "c3",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 5695,
+    "originalPrice": 6700,
+    "discountRate": 15,
+    "description": "Converse imzalı Samba OG, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/converse-samba-og-103-1/600/600",
+      "https://picsum.photos/seed/converse-samba-og-103-2/600/600",
+      "https://picsum.photos/seed/converse-samba-og-103-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 39,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 40,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 41,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 42,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 43,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 44,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 40,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p104",
+    "slug": "the-north-face-gazelle-indoor-104",
+    "name": "The North Face Gazelle Indoor #104",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c4",
+    "categorySlug": "bot-outdoor",
+    "price": 7350,
+    "description": "The North Face imzalı Gazelle Indoor, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/the-north-face-gazelle-indoor-104-1/600/600",
+      "https://picsum.photos/seed/the-north-face-gazelle-indoor-104-2/600/600",
+      "https://picsum.photos/seed/the-north-face-gazelle-indoor-104-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 39,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 40,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 41,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 42,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 43,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 44,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 5,
+    "reviewCount": 43,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p105",
+    "slug": "nike-forum-low-105",
+    "name": "Nike Forum Low #105",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c5",
+    "categorySlug": "sweatshirt-hoodie",
+    "price": 1800,
+    "description": "Nike imzalı Forum Low, günlük sokak stilin ve yüksek konfor için tasarlandı. Dayanıklı malzeme yapısı ve zamansız silüetiyle dolabının favori parçası olmaya aday.",
+    "images": [
+      "https://picsum.photos/seed/nike-forum-low-105-1/600/600",
+      "https://picsum.photos/seed/nike-forum-low-105-2/600/600",
+      "https://picsum.photos/seed/nike-forum-low-105-3/600/600"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 3.8,
+    "reviewCount": 46,
+    "isNew": false,
+    "isFeatured": false
+  }
+]

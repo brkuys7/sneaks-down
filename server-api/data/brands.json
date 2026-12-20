@@ -1,0 +1,50 @@
+[
+  {
+    "id": "b1",
+    "name": "Nike",
+    "slug": "nike",
+    "description": "Just Do It."
+  },
+  {
+    "id": "b2",
+    "name": "Jordan",
+    "slug": "jordan",
+    "description": "İkonik basketbol ve sokak stili."
+  },
+  {
+    "id": "b3",
+    "name": "Adidas",
+    "slug": "adidas",
+    "description": "Originals ve performans koleksiyonları."
+  },
+  {
+    "id": "b4",
+    "name": "New Balance",
+    "slug": "new-balance",
+    "description": "Konfor ve retro koşu silüetleri."
+  },
+  {
+    "id": "b5",
+    "name": "Puma",
+    "slug": "puma",
+    "description": "Hız ve sokak modasının kesişimi."
+  },
+  {
+    "id": "b6",
+    "name": "Vans",
+    "slug": "vans",
+    "description": "Off The Wall kaykay kültürü."
+  },
+  {
+    "id": "b7",
+    "name": "Converse",
+    "slug": "converse",
+    "description": "Klasik kanvas ve zamansız tasarım."
+  },
+  {
+    "id": "b8",
+    "name": "The North Face",
+    "slug": "the-north-face",
+    "description": "Outdoor ve şehir dayanıklılığı."
+  }
+]
