@@ -13,7 +13,7 @@ await useAsyncData(
   async () => {
     await Promise.all([
       catalogStore.fetchCategories(),
-      catalogStore.fetchProductsByCategory(slug.value),
+      catalogStore.fetchProducts({ category: slug.value }),
     ]);
     return true;
   },
