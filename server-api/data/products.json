@@ -71,7 +71,7 @@
     "brandName": "Nike",
     "categoryId": "c1",
     "categorySlug": "sneaker",
-    "price": 3750,
+    "price": 3520,
     "description": "Nike imzalı Dunk Low Retro, sneaker kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
       "/images/sneaker-black-white.png"
@@ -133,10 +133,10 @@
     "brandName": "Adidas",
     "categoryId": "c1",
     "categorySlug": "sneaker",
-    "price": 4300,
+    "price": 3840,
     "description": "Adidas imzalı Samba OG, sneaker kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/sneaker-beige-olive.png"
+      "/images/sneaker-navy.png"
     ],
     "variants": [
       {
@@ -195,12 +195,12 @@
     "brandName": "New Balance",
     "categoryId": "c1",
     "categorySlug": "sneaker",
-    "price": 4123,
-    "originalPrice": 4850,
+    "price": 3536,
+    "originalPrice": 4160,
     "discountRate": 15,
     "description": "New Balance imzalı 9060 Suede, sneaker kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/sneaker-white.png"
+      "/images/sneaker-black-gum.png"
     ],
     "variants": [
       {
@@ -259,10 +259,10 @@
     "brandName": "Vans",
     "categoryId": "c1",
     "categorySlug": "sneaker",
-    "price": 5400,
+    "price": 4480,
     "description": "Vans imzalı Old Skool Classic, sneaker kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/sneaker-black-white.png"
+      "/images/sneaker-beige-olive.png"
     ],
     "variants": [
       {
@@ -315,111 +315,123 @@
   },
   {
     "id": "p6",
-    "slug": "jordan-air-jordan-1-mid-6",
-    "name": "Jordan Air Jordan 1 Mid",
-    "brandId": "b2",
-    "brandName": "Jordan",
-    "categoryId": "c2",
-    "categorySlug": "basketbol-ayakkabisi",
-    "price": 4200,
-    "description": "Jordan imzalı Air Jordan 1 Mid, basketbol ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "slug": "adidas-gazelle-indoor-6",
+    "name": "Adidas Gazelle Indoor",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c1",
+    "categorySlug": "sneaker",
+    "price": 4800,
+    "description": "Adidas imzalı Gazelle Indoor, sneaker kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/sneaker-black-red.png"
+      "/images/sneaker-white.png"
     ],
     "variants": [
       {
-        "size": 40,
+        "size": 38,
         "stock": 10,
         "color": "Siyah",
         "colorHex": "#111111"
       },
       {
-        "size": 41,
+        "size": 39,
         "stock": 11,
         "color": "Beyaz",
         "colorHex": "#F5F5F5"
       },
       {
-        "size": 42,
+        "size": 40,
         "stock": 12,
         "color": "Gri",
         "colorHex": "#808080"
       },
       {
-        "size": 43,
+        "size": 41,
         "stock": 13,
         "color": "Lacivert",
         "colorHex": "#1B2A4A"
       },
       {
-        "size": 44,
+        "size": 42,
         "stock": 14,
         "color": "Kırmızı",
         "colorHex": "#C62828"
       },
       {
-        "size": 45,
+        "size": 43,
         "stock": 15,
         "color": "Siyah",
         "colorHex": "#111111"
+      },
+      {
+        "size": 44,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
       }
     ],
     "rating": 4.5,
     "reviewCount": 21,
     "isNew": true,
-    "isFeatured": true
+    "isFeatured": false
   },
   {
     "id": "p7",
-    "slug": "jordan-air-jordan-4-retro-7",
-    "name": "Jordan Air Jordan 4 Retro",
-    "brandId": "b2",
-    "brandName": "Jordan",
-    "categoryId": "c2",
-    "categorySlug": "basketbol-ayakkabisi",
-    "price": 4165,
-    "originalPrice": 4900,
+    "slug": "new-balance-550-classic-7",
+    "name": "New Balance 550 Classic",
+    "brandId": "b4",
+    "brandName": "New Balance",
+    "categoryId": "c1",
+    "categorySlug": "sneaker",
+    "price": 4352,
+    "originalPrice": 5120,
     "discountRate": 15,
-    "description": "Jordan imzalı Air Jordan 4 Retro, basketbol ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "description": "New Balance imzalı 550 Classic, sneaker kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/sneaker-high-top.png"
+      "/images/sneaker-black-white.png"
     ],
     "variants": [
       {
-        "size": 40,
+        "size": 38,
         "stock": 11,
         "color": "Beyaz",
         "colorHex": "#F5F5F5"
       },
       {
-        "size": 41,
+        "size": 39,
         "stock": 12,
         "color": "Gri",
         "colorHex": "#808080"
       },
       {
-        "size": 42,
+        "size": 40,
         "stock": 13,
         "color": "Lacivert",
         "colorHex": "#1B2A4A"
       },
       {
-        "size": 43,
+        "size": 41,
         "stock": 14,
         "color": "Kırmızı",
         "colorHex": "#C62828"
       },
       {
-        "size": 44,
+        "size": 42,
         "stock": 15,
         "color": "Siyah",
         "colorHex": "#111111"
       },
       {
-        "size": 45,
+        "size": 43,
         "stock": 16,
         "color": "Beyaz",
         "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 44,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
       }
     ],
     "rating": 4.6,
@@ -429,53 +441,59 @@
   },
   {
     "id": "p8",
-    "slug": "nike-lebron-xxi-8",
-    "name": "Nike LeBron XXI",
-    "brandId": "b1",
-    "brandName": "Nike",
-    "categoryId": "c2",
-    "categorySlug": "basketbol-ayakkabisi",
-    "price": 5600,
-    "description": "Nike imzalı LeBron XXI, basketbol ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "slug": "puma-suede-xl-8",
+    "name": "Puma Suede XL",
+    "brandId": "b5",
+    "brandName": "Puma",
+    "categoryId": "c1",
+    "categorySlug": "sneaker",
+    "price": 5440,
+    "description": "Puma imzalı Suede XL, sneaker kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/sneaker-black-red.png"
+      "/images/sneaker-navy.png"
     ],
     "variants": [
       {
-        "size": 40,
+        "size": 38,
         "stock": 12,
         "color": "Gri",
         "colorHex": "#808080"
       },
       {
-        "size": 41,
+        "size": 39,
         "stock": 13,
         "color": "Lacivert",
         "colorHex": "#1B2A4A"
       },
       {
-        "size": 42,
+        "size": 40,
         "stock": 14,
         "color": "Kırmızı",
         "colorHex": "#C62828"
       },
       {
-        "size": 43,
+        "size": 41,
         "stock": 15,
         "color": "Siyah",
         "colorHex": "#111111"
       },
       {
-        "size": 44,
+        "size": 42,
         "stock": 16,
         "color": "Beyaz",
         "colorHex": "#F5F5F5"
       },
       {
-        "size": 45,
+        "size": 43,
         "stock": 17,
         "color": "Gri",
         "colorHex": "#808080"
+      },
+      {
+        "size": 44,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
       }
     ],
     "rating": 4.7,
@@ -485,53 +503,59 @@
   },
   {
     "id": "p9",
-    "slug": "adidas-harden-vol-8-9",
-    "name": "Adidas Harden Vol. 8",
-    "brandId": "b3",
-    "brandName": "Adidas",
-    "categoryId": "c2",
-    "categorySlug": "basketbol-ayakkabisi",
-    "price": 6300,
-    "description": "Adidas imzalı Harden Vol. 8, basketbol ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "slug": "converse-chuck-70-low-9",
+    "name": "Converse Chuck 70 Low",
+    "brandId": "b7",
+    "brandName": "Converse",
+    "categoryId": "c1",
+    "categorySlug": "sneaker",
+    "price": 5760,
+    "description": "Converse imzalı Chuck 70 Low, sneaker kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/sneaker-high-top.png"
+      "/images/sneaker-black-gum.png"
     ],
     "variants": [
       {
-        "size": 40,
+        "size": 38,
         "stock": 13,
         "color": "Lacivert",
         "colorHex": "#1B2A4A"
       },
       {
-        "size": 41,
+        "size": 39,
         "stock": 14,
         "color": "Kırmızı",
         "colorHex": "#C62828"
       },
       {
-        "size": 42,
+        "size": 40,
         "stock": 15,
         "color": "Siyah",
         "colorHex": "#111111"
       },
       {
-        "size": 43,
+        "size": 41,
         "stock": 16,
         "color": "Beyaz",
         "colorHex": "#F5F5F5"
       },
       {
-        "size": 44,
+        "size": 42,
         "stock": 17,
         "color": "Gri",
         "colorHex": "#808080"
       },
       {
-        "size": 45,
+        "size": 43,
         "stock": 18,
         "color": "Lacivert",
         "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 44,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
       }
     ],
     "rating": 4.8,
@@ -541,55 +565,61 @@
   },
   {
     "id": "p10",
-    "slug": "puma-mb-03-lo-10",
-    "name": "Puma MB.03 Lo",
-    "brandId": "b5",
-    "brandName": "Puma",
-    "categoryId": "c2",
-    "categorySlug": "basketbol-ayakkabisi",
-    "price": 5950,
-    "originalPrice": 7000,
+    "slug": "nike-cortez-textile-10",
+    "name": "Nike Cortez Textile",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c1",
+    "categorySlug": "sneaker",
+    "price": 5168,
+    "originalPrice": 6080,
     "discountRate": 15,
-    "description": "Puma imzalı MB.03 Lo, basketbol ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "description": "Nike imzalı Cortez Textile, sneaker kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/sneaker-black-red.png"
+      "/images/sneaker-beige-olive.png"
     ],
     "variants": [
       {
-        "size": 40,
+        "size": 38,
         "stock": 14,
         "color": "Kırmızı",
         "colorHex": "#C62828"
       },
       {
-        "size": 41,
+        "size": 39,
         "stock": 15,
         "color": "Siyah",
         "colorHex": "#111111"
       },
       {
-        "size": 42,
+        "size": 40,
         "stock": 16,
         "color": "Beyaz",
         "colorHex": "#F5F5F5"
       },
       {
-        "size": 43,
+        "size": 41,
         "stock": 17,
         "color": "Gri",
         "colorHex": "#808080"
       },
       {
-        "size": 44,
+        "size": 42,
         "stock": 18,
         "color": "Lacivert",
         "colorHex": "#1B2A4A"
       },
       {
-        "size": 45,
+        "size": 43,
         "stock": 19,
         "color": "Kırmızı",
         "colorHex": "#C62828"
+      },
+      {
+        "size": 44,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
       }
     ],
     "rating": 4.9,
@@ -599,59 +629,53 @@
   },
   {
     "id": "p11",
-    "slug": "nike-pegasus-41-11",
-    "name": "Nike Pegasus 41",
-    "brandId": "b1",
-    "brandName": "Nike",
-    "categoryId": "c3",
-    "categorySlug": "kosu-ayakkabisi",
-    "price": 3600,
-    "description": "Nike imzalı Pegasus 41, koşu ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "slug": "jordan-air-jordan-1-mid-11",
+    "name": "Jordan Air Jordan 1 Mid",
+    "brandId": "b2",
+    "brandName": "Jordan",
+    "categoryId": "c2",
+    "categorySlug": "basketbol-ayakkabisi",
+    "price": 4200,
+    "description": "Jordan imzalı Air Jordan 1 Mid, basketbol ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/sneaker-grey-run.png"
+      "/images/basketball-white-blue.png"
     ],
     "variants": [
       {
-        "size": 38,
+        "size": 40,
         "stock": 15,
         "color": "Siyah",
         "colorHex": "#111111"
       },
       {
-        "size": 39,
+        "size": 41,
         "stock": 16,
         "color": "Beyaz",
         "colorHex": "#F5F5F5"
       },
       {
-        "size": 40,
+        "size": 42,
         "stock": 17,
         "color": "Gri",
         "colorHex": "#808080"
       },
       {
-        "size": 41,
+        "size": 43,
         "stock": 18,
         "color": "Lacivert",
         "colorHex": "#1B2A4A"
       },
       {
-        "size": 42,
+        "size": 44,
         "stock": 19,
         "color": "Kırmızı",
         "colorHex": "#C62828"
       },
       {
-        "size": 43,
+        "size": 45,
         "stock": 5,
         "color": "Siyah",
         "colorHex": "#111111"
-      },
-      {
-        "size": 44,
-        "stock": 6,
-        "color": "Beyaz",
-        "colorHex": "#F5F5F5"
       }
     ],
     "rating": 4,
@@ -661,123 +685,111 @@
   },
   {
     "id": "p12",
-    "slug": "adidas-ultraboost-light-12",
-    "name": "Adidas Ultraboost Light",
-    "brandId": "b3",
-    "brandName": "Adidas",
-    "categoryId": "c3",
-    "categorySlug": "kosu-ayakkabisi",
-    "price": 4200,
-    "description": "Adidas imzalı Ultraboost Light, koşu ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "slug": "jordan-air-jordan-4-retro-12",
+    "name": "Jordan Air Jordan 4 Retro",
+    "brandId": "b2",
+    "brandName": "Jordan",
+    "categoryId": "c2",
+    "categorySlug": "basketbol-ayakkabisi",
+    "price": 4550,
+    "description": "Jordan imzalı Air Jordan 4 Retro, basketbol ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/sneaker-white.png"
+      "/images/sneaker-black-red.png"
     ],
     "variants": [
       {
-        "size": 38,
+        "size": 40,
         "stock": 16,
         "color": "Beyaz",
         "colorHex": "#F5F5F5"
       },
       {
-        "size": 39,
+        "size": 41,
         "stock": 17,
         "color": "Gri",
         "colorHex": "#808080"
       },
       {
-        "size": 40,
+        "size": 42,
         "stock": 18,
         "color": "Lacivert",
         "colorHex": "#1B2A4A"
       },
       {
-        "size": 41,
+        "size": 43,
         "stock": 19,
         "color": "Kırmızı",
         "colorHex": "#C62828"
       },
       {
-        "size": 42,
+        "size": 44,
         "stock": 5,
         "color": "Siyah",
         "colorHex": "#111111"
       },
       {
-        "size": 43,
+        "size": 45,
         "stock": 6,
         "color": "Beyaz",
         "colorHex": "#F5F5F5"
-      },
-      {
-        "size": 44,
-        "stock": 7,
-        "color": "Gri",
-        "colorHex": "#808080"
       }
     ],
     "rating": 4.1,
     "reviewCount": 39,
-    "isNew": false,
+    "isNew": true,
     "isFeatured": false
   },
   {
     "id": "p13",
-    "slug": "new-balance-fresh-foam-x-1080-13",
-    "name": "New Balance Fresh Foam X 1080",
-    "brandId": "b4",
-    "brandName": "New Balance",
-    "categoryId": "c3",
-    "categorySlug": "kosu-ayakkabisi",
-    "price": 4080,
-    "originalPrice": 4800,
+    "slug": "nike-lebron-xxi-13",
+    "name": "Nike LeBron XXI",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c2",
+    "categorySlug": "basketbol-ayakkabisi",
+    "price": 4165,
+    "originalPrice": 4900,
     "discountRate": 15,
-    "description": "New Balance imzalı Fresh Foam X 1080, koşu ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "description": "Nike imzalı LeBron XXI, basketbol ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/sneaker-grey-run.png"
+      "/images/sneaker-high-top.png"
     ],
     "variants": [
       {
-        "size": 38,
+        "size": 40,
         "stock": 17,
         "color": "Gri",
         "colorHex": "#808080"
       },
       {
-        "size": 39,
+        "size": 41,
         "stock": 18,
         "color": "Lacivert",
         "colorHex": "#1B2A4A"
       },
       {
-        "size": 40,
+        "size": 42,
         "stock": 19,
         "color": "Kırmızı",
         "colorHex": "#C62828"
       },
       {
-        "size": 41,
+        "size": 43,
         "stock": 5,
         "color": "Siyah",
         "colorHex": "#111111"
       },
       {
-        "size": 42,
+        "size": 44,
         "stock": 6,
         "color": "Beyaz",
         "colorHex": "#F5F5F5"
       },
       {
-        "size": 43,
+        "size": 45,
         "stock": 7,
         "color": "Gri",
         "colorHex": "#808080"
-      },
-      {
-        "size": 44,
-        "stock": 8,
-        "color": "Lacivert",
-        "colorHex": "#1B2A4A"
       }
     ],
     "rating": 4.2,
@@ -787,59 +799,53 @@
   },
   {
     "id": "p14",
-    "slug": "puma-velocity-nitro-3-14",
-    "name": "Puma Velocity Nitro 3",
-    "brandId": "b5",
-    "brandName": "Puma",
-    "categoryId": "c3",
-    "categorySlug": "kosu-ayakkabisi",
-    "price": 5400,
-    "description": "Puma imzalı Velocity Nitro 3, koşu ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "slug": "adidas-harden-vol-8-14",
+    "name": "Adidas Harden Vol. 8",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c2",
+    "categorySlug": "basketbol-ayakkabisi",
+    "price": 5250,
+    "description": "Adidas imzalı Harden Vol. 8, basketbol ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/sneaker-white.png"
+      "/images/basketball-white-blue.png"
     ],
     "variants": [
       {
-        "size": 38,
+        "size": 40,
         "stock": 18,
         "color": "Lacivert",
         "colorHex": "#1B2A4A"
       },
       {
-        "size": 39,
+        "size": 41,
         "stock": 19,
         "color": "Kırmızı",
         "colorHex": "#C62828"
       },
       {
-        "size": 40,
+        "size": 42,
         "stock": 5,
         "color": "Siyah",
         "colorHex": "#111111"
       },
       {
-        "size": 41,
+        "size": 43,
         "stock": 6,
         "color": "Beyaz",
         "colorHex": "#F5F5F5"
       },
       {
-        "size": 42,
+        "size": 44,
         "stock": 7,
         "color": "Gri",
         "colorHex": "#808080"
       },
       {
-        "size": 43,
+        "size": 45,
         "stock": 8,
         "color": "Lacivert",
         "colorHex": "#1B2A4A"
-      },
-      {
-        "size": 44,
-        "stock": 9,
-        "color": "Kırmızı",
-        "colorHex": "#C62828"
       }
     ],
     "rating": 4.3,
@@ -849,59 +855,53 @@
   },
   {
     "id": "p15",
-    "slug": "nike-air-zoom-vomero-17-15",
-    "name": "Nike Air Zoom Vomero 17",
-    "brandId": "b1",
-    "brandName": "Nike",
-    "categoryId": "c3",
-    "categorySlug": "kosu-ayakkabisi",
-    "price": 6000,
-    "description": "Nike imzalı Air Zoom Vomero 17, koşu ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "slug": "puma-mb-03-lo-15",
+    "name": "Puma MB.03 Lo",
+    "brandId": "b5",
+    "brandName": "Puma",
+    "categoryId": "c2",
+    "categorySlug": "basketbol-ayakkabisi",
+    "price": 5600,
+    "description": "Puma imzalı MB.03 Lo, basketbol ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/sneaker-grey-run.png"
+      "/images/sneaker-black-red.png"
     ],
     "variants": [
       {
-        "size": 38,
+        "size": 40,
         "stock": 19,
         "color": "Kırmızı",
         "colorHex": "#C62828"
       },
       {
-        "size": 39,
+        "size": 41,
         "stock": 5,
         "color": "Siyah",
         "colorHex": "#111111"
       },
       {
-        "size": 40,
+        "size": 42,
         "stock": 6,
         "color": "Beyaz",
         "colorHex": "#F5F5F5"
       },
       {
-        "size": 41,
+        "size": 43,
         "stock": 7,
         "color": "Gri",
         "colorHex": "#808080"
       },
       {
-        "size": 42,
+        "size": 44,
         "stock": 8,
         "color": "Lacivert",
         "colorHex": "#1B2A4A"
       },
       {
-        "size": 43,
+        "size": 45,
         "stock": 9,
         "color": "Kırmızı",
         "colorHex": "#C62828"
-      },
-      {
-        "size": 44,
-        "stock": 10,
-        "color": "Siyah",
-        "colorHex": "#111111"
       }
     ],
     "rating": 4.4,
@@ -911,52 +911,52 @@
   },
   {
     "id": "p16",
-    "slug": "the-north-face-vectiv-exploris-mid-16",
-    "name": "The North Face VECTIV Exploris Mid",
-    "brandId": "b8",
-    "brandName": "The North Face",
-    "categoryId": "c4",
-    "categorySlug": "bot-outdoor",
-    "price": 3825,
-    "originalPrice": 4500,
+    "slug": "nike-kd-17-16",
+    "name": "Nike KD 17",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c2",
+    "categorySlug": "basketbol-ayakkabisi",
+    "price": 5058,
+    "originalPrice": 5950,
     "discountRate": 15,
-    "description": "The North Face imzalı VECTIV Exploris Mid, bot & outdoor kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "description": "Nike imzalı KD 17, basketbol ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
       "/images/sneaker-high-top.png"
     ],
     "variants": [
       {
-        "size": 39,
+        "size": 40,
         "stock": 5,
         "color": "Siyah",
         "colorHex": "#111111"
       },
       {
-        "size": 40,
+        "size": 41,
         "stock": 6,
         "color": "Beyaz",
         "colorHex": "#F5F5F5"
       },
       {
-        "size": 41,
+        "size": 42,
         "stock": 7,
         "color": "Gri",
         "colorHex": "#808080"
       },
       {
-        "size": 42,
+        "size": 43,
         "stock": 8,
         "color": "Lacivert",
         "colorHex": "#1B2A4A"
       },
       {
-        "size": 43,
+        "size": 44,
         "stock": 9,
         "color": "Kırmızı",
         "colorHex": "#C62828"
       },
       {
-        "size": 44,
+        "size": 45,
         "stock": 10,
         "color": "Siyah",
         "colorHex": "#111111"
@@ -964,55 +964,55 @@
     ],
     "rating": 4.5,
     "reviewCount": 6,
-    "isNew": true,
-    "isFeatured": true
+    "isNew": false,
+    "isFeatured": false
   },
   {
     "id": "p17",
-    "slug": "the-north-face-thermoball-traction-bootie-17",
-    "name": "The North Face Thermoball Traction Bootie",
-    "brandId": "b8",
-    "brandName": "The North Face",
-    "categoryId": "c4",
-    "categorySlug": "bot-outdoor",
-    "price": 5250,
-    "description": "The North Face imzalı Thermoball Traction Bootie, bot & outdoor kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "slug": "jordan-luka-3-17",
+    "name": "Jordan Luka 3",
+    "brandId": "b2",
+    "brandName": "Jordan",
+    "categoryId": "c2",
+    "categorySlug": "basketbol-ayakkabisi",
+    "price": 6300,
+    "description": "Jordan imzalı Luka 3, basketbol ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/sneaker-beige-olive.png"
+      "/images/basketball-white-blue.png"
     ],
     "variants": [
       {
-        "size": 39,
+        "size": 40,
         "stock": 6,
         "color": "Beyaz",
         "colorHex": "#F5F5F5"
       },
       {
-        "size": 40,
+        "size": 41,
         "stock": 7,
         "color": "Gri",
         "colorHex": "#808080"
       },
       {
-        "size": 41,
+        "size": 42,
         "stock": 8,
         "color": "Lacivert",
         "colorHex": "#1B2A4A"
       },
       {
-        "size": 42,
+        "size": 43,
         "stock": 9,
         "color": "Kırmızı",
         "colorHex": "#C62828"
       },
       {
-        "size": 43,
+        "size": 44,
         "stock": 10,
         "color": "Siyah",
         "colorHex": "#111111"
       },
       {
-        "size": 44,
+        "size": 45,
         "stock": 11,
         "color": "Beyaz",
         "colorHex": "#F5F5F5"
@@ -1025,16 +1025,926 @@
   },
   {
     "id": "p18",
-    "slug": "adidas-terrex-free-hiker-2-18",
+    "slug": "adidas-ae-1-low-18",
+    "name": "Adidas AE 1 Low",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c2",
+    "categorySlug": "basketbol-ayakkabisi",
+    "price": 6650,
+    "description": "Adidas imzalı AE 1 Low, basketbol ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/sneaker-black-red.png"
+    ],
+    "variants": [
+      {
+        "size": 40,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 41,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 42,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 43,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 44,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 45,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 12,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p19",
+    "slug": "nike-giannis-freak-6-19",
+    "name": "Nike Giannis Freak 6",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c2",
+    "categorySlug": "basketbol-ayakkabisi",
+    "price": 5950,
+    "originalPrice": 7000,
+    "discountRate": 15,
+    "description": "Nike imzalı Giannis Freak 6, basketbol ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/sneaker-high-top.png"
+    ],
+    "variants": [
+      {
+        "size": 40,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 41,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 42,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 43,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 44,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 45,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 15,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p20",
+    "slug": "puma-all-pro-nitro-20",
+    "name": "Puma All-Pro Nitro",
+    "brandId": "b5",
+    "brandName": "Puma",
+    "categoryId": "c2",
+    "categorySlug": "basketbol-ayakkabisi",
+    "price": 7350,
+    "description": "Puma imzalı All-Pro Nitro, basketbol ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/basketball-white-blue.png"
+    ],
+    "variants": [
+      {
+        "size": 40,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 41,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 42,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 43,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 44,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 45,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 18,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p21",
+    "slug": "nike-pegasus-41-21",
+    "name": "Nike Pegasus 41",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c3",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 3600,
+    "description": "Nike imzalı Pegasus 41, koşu ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/running-neon.png"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 39,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 40,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 41,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 42,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 43,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 44,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 21,
+    "isNew": true,
+    "isFeatured": true
+  },
+  {
+    "id": "p22",
+    "slug": "adidas-ultraboost-light-22",
+    "name": "Adidas Ultraboost Light",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c3",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 3315,
+    "originalPrice": 3900,
+    "discountRate": 15,
+    "description": "Adidas imzalı Ultraboost Light, koşu ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/sneaker-grey-run.png"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 39,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 40,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 41,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 42,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 43,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 44,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 24,
+    "isNew": true,
+    "isFeatured": false
+  },
+  {
+    "id": "p23",
+    "slug": "new-balance-fresh-foam-x-1080-23",
+    "name": "New Balance Fresh Foam X 1080",
+    "brandId": "b4",
+    "brandName": "New Balance",
+    "categoryId": "c3",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 4200,
+    "description": "New Balance imzalı Fresh Foam X 1080, koşu ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/running-neon.png"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 39,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 40,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 41,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 42,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 43,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 44,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 27,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p24",
+    "slug": "puma-velocity-nitro-3-24",
+    "name": "Puma Velocity Nitro 3",
+    "brandId": "b5",
+    "brandName": "Puma",
+    "categoryId": "c3",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 4500,
+    "description": "Puma imzalı Velocity Nitro 3, koşu ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/sneaker-grey-run.png"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 39,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 40,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 41,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 42,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 43,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 44,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 30,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p25",
+    "slug": "nike-air-zoom-vomero-17-25",
+    "name": "Nike Air Zoom Vomero 17",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c3",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 4080,
+    "originalPrice": 4800,
+    "discountRate": 15,
+    "description": "Nike imzalı Air Zoom Vomero 17, koşu ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/running-neon.png"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 39,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 40,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 41,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 42,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 43,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 44,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 33,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p26",
+    "slug": "adidas-adizero-sl2-26",
+    "name": "Adidas Adizero SL2",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c3",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 5100,
+    "description": "Adidas imzalı Adizero SL2, koşu ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/sneaker-grey-run.png"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 39,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 40,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 41,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 42,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 43,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 44,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 36,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p27",
+    "slug": "new-balance-rebel-v4-27",
+    "name": "New Balance Rebel v4",
+    "brandId": "b4",
+    "brandName": "New Balance",
+    "categoryId": "c3",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 5400,
+    "description": "New Balance imzalı Rebel v4, koşu ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/running-neon.png"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 39,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 40,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 41,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 42,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 43,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 44,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 39,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p28",
+    "slug": "nike-infinityrn-4-28",
+    "name": "Nike InfinityRN 4",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c3",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 4845,
+    "originalPrice": 5700,
+    "discountRate": 15,
+    "description": "Nike imzalı InfinityRN 4, koşu ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/sneaker-grey-run.png"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 39,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 40,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 41,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 42,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 43,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 44,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 42,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p29",
+    "slug": "puma-deviate-nitro-3-29",
+    "name": "Puma Deviate Nitro 3",
+    "brandId": "b5",
+    "brandName": "Puma",
+    "categoryId": "c3",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 6000,
+    "description": "Puma imzalı Deviate Nitro 3, koşu ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/running-neon.png"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 39,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 40,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 41,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 42,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 43,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 44,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 45,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p30",
+    "slug": "adidas-supernova-rise-30",
+    "name": "Adidas Supernova Rise",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c3",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 6300,
+    "description": "Adidas imzalı Supernova Rise, koşu ayakkabısı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/sneaker-grey-run.png"
+    ],
+    "variants": [
+      {
+        "size": 38,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 39,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 40,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 41,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 42,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 43,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 44,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 48,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p31",
+    "slug": "the-north-face-vectiv-exploris-mid-31",
+    "name": "The North Face VECTIV Exploris Mid",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c4",
+    "categorySlug": "bot-outdoor",
+    "price": 3825,
+    "originalPrice": 4500,
+    "discountRate": 15,
+    "description": "The North Face imzalı VECTIV Exploris Mid, bot & outdoor kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/boot-brown.png"
+    ],
+    "variants": [
+      {
+        "size": 39,
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 40,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 41,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 42,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 43,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 44,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 6,
+    "isNew": true,
+    "isFeatured": true
+  },
+  {
+    "id": "p32",
+    "slug": "the-north-face-thermoball-traction-bootie-32",
+    "name": "The North Face Thermoball Traction Bootie",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c4",
+    "categorySlug": "bot-outdoor",
+    "price": 4880,
+    "description": "The North Face imzalı Thermoball Traction Bootie, bot & outdoor kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/boot-black.png"
+    ],
+    "variants": [
+      {
+        "size": 39,
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 40,
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 41,
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 42,
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 43,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 44,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 9,
+    "isNew": true,
+    "isFeatured": false
+  },
+  {
+    "id": "p33",
+    "slug": "adidas-terrex-free-hiker-2-33",
     "name": "Adidas Terrex Free Hiker 2",
     "brandId": "b3",
     "brandName": "Adidas",
     "categoryId": "c4",
     "categorySlug": "bot-outdoor",
-    "price": 6000,
+    "price": 5260,
     "description": "Adidas imzalı Terrex Free Hiker 2, bot & outdoor kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/sneaker-high-top.png"
+      "/images/boot-brown.png"
     ],
     "variants": [
       {
@@ -1074,25 +1984,25 @@
         "colorHex": "#808080"
       }
     ],
-    "rating": 4.7,
+    "rating": 4.2,
     "reviewCount": 12,
     "isNew": false,
     "isFeatured": false
   },
   {
-    "id": "p19",
-    "slug": "nike-acg-mountain-fly-2-19",
+    "id": "p34",
+    "slug": "nike-acg-mountain-fly-2-34",
     "name": "Nike ACG Mountain Fly 2",
     "brandId": "b1",
     "brandName": "Nike",
     "categoryId": "c4",
     "categorySlug": "bot-outdoor",
-    "price": 5738,
-    "originalPrice": 6750,
+    "price": 4794,
+    "originalPrice": 5640,
     "discountRate": 15,
     "description": "Nike imzalı ACG Mountain Fly 2, bot & outdoor kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/sneaker-beige-olive.png"
+      "/images/boot-black.png"
     ],
     "variants": [
       {
@@ -1132,23 +2042,23 @@
         "colorHex": "#1B2A4A"
       }
     ],
-    "rating": 4.8,
+    "rating": 4.3,
     "reviewCount": 15,
     "isNew": false,
     "isFeatured": false
   },
   {
-    "id": "p20",
-    "slug": "converse-chuck-taylor-lugged-winter-20",
+    "id": "p35",
+    "slug": "converse-chuck-taylor-lugged-winter-35",
     "name": "Converse Chuck Taylor Lugged Winter",
     "brandId": "b7",
     "brandName": "Converse",
     "categoryId": "c4",
     "categorySlug": "bot-outdoor",
-    "price": 7500,
+    "price": 6020,
     "description": "Converse imzalı Chuck Taylor Lugged Winter, bot & outdoor kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/sneaker-high-top.png"
+      "/images/boot-brown.png"
     ],
     "variants": [
       {
@@ -1188,14 +2098,298 @@
         "colorHex": "#C62828"
       }
     ],
-    "rating": 4.9,
+    "rating": 4.4,
     "reviewCount": 18,
     "isNew": false,
     "isFeatured": false
   },
   {
-    "id": "p21",
-    "slug": "nike-club-fleece-hoodie-21",
+    "id": "p36",
+    "slug": "the-north-face-back-to-berkeley-iv-36",
+    "name": "The North Face Back-To-Berkeley IV",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c4",
+    "categorySlug": "bot-outdoor",
+    "price": 6400,
+    "description": "The North Face imzalı Back-To-Berkeley IV, bot & outdoor kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/boot-black.png"
+    ],
+    "variants": [
+      {
+        "size": 39,
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 40,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 41,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 42,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 43,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 44,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 21,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p37",
+    "slug": "adidas-terrex-ax4-mid-gtx-37",
+    "name": "Adidas Terrex AX4 Mid GTX",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c4",
+    "categorySlug": "bot-outdoor",
+    "price": 5763,
+    "originalPrice": 6780,
+    "discountRate": 15,
+    "description": "Adidas imzalı Terrex AX4 Mid GTX, bot & outdoor kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/boot-brown.png"
+    ],
+    "variants": [
+      {
+        "size": 39,
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 40,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 41,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 42,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 43,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 44,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 24,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p38",
+    "slug": "nike-manoa-leather-boot-38",
+    "name": "Nike Manoa Leather Boot",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c4",
+    "categorySlug": "bot-outdoor",
+    "price": 7160,
+    "description": "Nike imzalı Manoa Leather Boot, bot & outdoor kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/boot-black.png"
+    ],
+    "variants": [
+      {
+        "size": 39,
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 40,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 41,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 42,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 43,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 44,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 27,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p39",
+    "slug": "the-north-face-glenclyffe-urban-mid-39",
+    "name": "The North Face Glenclyffe Urban Mid",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c4",
+    "categorySlug": "bot-outdoor",
+    "price": 7540,
+    "description": "The North Face imzalı Glenclyffe Urban Mid, bot & outdoor kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/boot-brown.png"
+    ],
+    "variants": [
+      {
+        "size": 39,
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 40,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 41,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 42,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 43,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 44,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 30,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p40",
+    "slug": "vans-mte-sk8-hi-waterproof-40",
+    "name": "Vans MTE Sk8-Hi Waterproof",
+    "brandId": "b6",
+    "brandName": "Vans",
+    "categoryId": "c4",
+    "categorySlug": "bot-outdoor",
+    "price": 6732,
+    "originalPrice": 7920,
+    "discountRate": 15,
+    "description": "Vans imzalı MTE Sk8-Hi Waterproof, bot & outdoor kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/boot-black.png"
+    ],
+    "variants": [
+      {
+        "size": 39,
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": 40,
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": 41,
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": 42,
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": 43,
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": 44,
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 33,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p41",
+    "slug": "nike-club-fleece-hoodie-41",
     "name": "Nike Club Fleece Hoodie",
     "brandId": "b1",
     "brandName": "Nike",
@@ -1209,6 +2403,452 @@
     "variants": [
       {
         "size": "S",
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "M",
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "L",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "XL",
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 36,
+    "isNew": true,
+    "isFeatured": true
+  },
+  {
+    "id": "p42",
+    "slug": "nike-tech-fleece-fermuarl-hoodie-42",
+    "name": "Nike Tech Fleece Fermuarlı Hoodie",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c5",
+    "categorySlug": "sweatshirt-hoodie",
+    "price": 2020,
+    "description": "Nike imzalı Tech Fleece Fermuarlı Hoodie, sweatshirt & hoodie kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/hoodie-grey.png"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "M",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "L",
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "XL",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 39,
+    "isNew": true,
+    "isFeatured": false
+  },
+  {
+    "id": "p43",
+    "slug": "adidas-trefoil-essentials-hoodie-43",
+    "name": "Adidas Trefoil Essentials Hoodie",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c5",
+    "categorySlug": "sweatshirt-hoodie",
+    "price": 1904,
+    "originalPrice": 2240,
+    "discountRate": 15,
+    "description": "Adidas imzalı Trefoil Essentials Hoodie, sweatshirt & hoodie kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/hoodie-black.png"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "M",
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "L",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "XL",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 42,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p44",
+    "slug": "jordan-brooklyn-fleece-sweatshirt-44",
+    "name": "Jordan Brooklyn Fleece Sweatshirt",
+    "brandId": "b2",
+    "brandName": "Jordan",
+    "categoryId": "c5",
+    "categorySlug": "sweatshirt-hoodie",
+    "price": 2460,
+    "description": "Jordan imzalı Brooklyn Fleece Sweatshirt, sweatshirt & hoodie kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/hoodie-grey.png"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "M",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "L",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "XL",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 45,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p45",
+    "slug": "the-north-face-drew-peak-pullover-hoodie-45",
+    "name": "The North Face Drew Peak Pullover Hoodie",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c5",
+    "categorySlug": "sweatshirt-hoodie",
+    "price": 2680,
+    "description": "The North Face imzalı Drew Peak Pullover Hoodie, sweatshirt & hoodie kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/hoodie-black.png"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 48,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p46",
+    "slug": "new-balance-athletics-french-terry-hoodie-46",
+    "name": "New Balance Athletics French Terry Hoodie",
+    "brandId": "b4",
+    "brandName": "New Balance",
+    "categoryId": "c5",
+    "categorySlug": "sweatshirt-hoodie",
+    "price": 2465,
+    "originalPrice": 2900,
+    "discountRate": 15,
+    "description": "New Balance imzalı Athletics French Terry Hoodie, sweatshirt & hoodie kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/hoodie-grey.png"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "M",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "L",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "XL",
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 6,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p47",
+    "slug": "puma-classics-oversized-hoodie-47",
+    "name": "Puma Classics Oversized Hoodie",
+    "brandId": "b5",
+    "brandName": "Puma",
+    "categoryId": "c5",
+    "categorySlug": "sweatshirt-hoodie",
+    "price": 3120,
+    "description": "Puma imzalı Classics Oversized Hoodie, sweatshirt & hoodie kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/hoodie-black.png"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "M",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "L",
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "XL",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 9,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p48",
+    "slug": "vans-core-basics-pullover-hoodie-48",
+    "name": "Vans Core Basics Pullover Hoodie",
+    "brandId": "b6",
+    "brandName": "Vans",
+    "categoryId": "c5",
+    "categorySlug": "sweatshirt-hoodie",
+    "price": 3340,
+    "description": "Vans imzalı Core Basics Pullover Hoodie, sweatshirt & hoodie kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/hoodie-grey.png"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "M",
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "L",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "XL",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 12,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p49",
+    "slug": "converse-embroidered-star-hoodie-49",
+    "name": "Converse Embroidered Star Hoodie",
+    "brandId": "b7",
+    "brandName": "Converse",
+    "categoryId": "c5",
+    "categorySlug": "sweatshirt-hoodie",
+    "price": 3026,
+    "originalPrice": 3560,
+    "discountRate": 15,
+    "description": "Converse imzalı Embroidered Star Hoodie, sweatshirt & hoodie kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/hoodie-black.png"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "M",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "L",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "XL",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 15,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p50",
+    "slug": "adidas-adicolor-crewneck-sweatshirt-50",
+    "name": "Adidas Adicolor Crewneck Sweatshirt",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c5",
+    "categorySlug": "sweatshirt-hoodie",
+    "price": 3780,
+    "description": "Adidas imzalı Adicolor Crewneck Sweatshirt, sweatshirt & hoodie kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/hoodie-grey.png"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 18,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p51",
+    "slug": "nike-sportswear-club-basic-ti-rt-51",
+    "name": "Nike Sportswear Club Basic Tişört",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c6",
+    "categorySlug": "tisort",
+    "price": 750,
+    "description": "Nike imzalı Sportswear Club Basic Tişört, tişört kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/tshirt-white.png"
+    ],
+    "variants": [
+      {
+        "size": "S",
         "stock": 10,
         "color": "Siyah",
         "colorHex": "#111111"
@@ -1238,19 +2878,19 @@
     "isFeatured": true
   },
   {
-    "id": "p22",
-    "slug": "nike-tech-fleece-fermuarl-hoodie-22",
-    "name": "Nike Tech Fleece Fermuarlı Hoodie",
-    "brandId": "b1",
-    "brandName": "Nike",
-    "categoryId": "c5",
-    "categorySlug": "sweatshirt-hoodie",
-    "price": 1913,
-    "originalPrice": 2250,
+    "id": "p52",
+    "slug": "adidas-originals-adicolor-3-stripes-ti-rt-52",
+    "name": "Adidas Originals Adicolor 3-Stripes Tişört",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c6",
+    "categorySlug": "tisort",
+    "price": 740,
+    "originalPrice": 870,
     "discountRate": 15,
-    "description": "Nike imzalı Tech Fleece Fermuarlı Hoodie, sweatshirt & hoodie kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "description": "Adidas imzalı Originals Adicolor 3-Stripes Tişört, tişört kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/hoodie-grey.png"
+      "/images/tshirt-black.png"
     ],
     "variants": [
       {
@@ -1280,21 +2920,21 @@
     ],
     "rating": 4.1,
     "reviewCount": 24,
-    "isNew": false,
+    "isNew": true,
     "isFeatured": false
   },
   {
-    "id": "p23",
-    "slug": "adidas-trefoil-essentials-hoodie-23",
-    "name": "Adidas Trefoil Essentials Hoodie",
-    "brandId": "b3",
-    "brandName": "Adidas",
-    "categoryId": "c5",
-    "categorySlug": "sweatshirt-hoodie",
-    "price": 2700,
-    "description": "Adidas imzalı Trefoil Essentials Hoodie, sweatshirt & hoodie kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "id": "p53",
+    "slug": "jordan-flight-essentials-oversize-ti-rt-53",
+    "name": "Jordan Flight Essentials Oversize Tişört",
+    "brandId": "b2",
+    "brandName": "Jordan",
+    "categoryId": "c6",
+    "categorySlug": "tisort",
+    "price": 990,
+    "description": "Jordan imzalı Flight Essentials Oversize Tişört, tişört kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/hoodie-black.png"
+      "/images/tshirt-white.png"
     ],
     "variants": [
       {
@@ -1328,17 +2968,17 @@
     "isFeatured": false
   },
   {
-    "id": "p24",
-    "slug": "jordan-brooklyn-fleece-sweatshirt-24",
-    "name": "Jordan Brooklyn Fleece Sweatshirt",
-    "brandId": "b2",
-    "brandName": "Jordan",
-    "categoryId": "c5",
-    "categorySlug": "sweatshirt-hoodie",
-    "price": 3150,
-    "description": "Jordan imzalı Brooklyn Fleece Sweatshirt, sweatshirt & hoodie kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "id": "p54",
+    "slug": "vans-classic-logo-bask-l-ti-rt-54",
+    "name": "Vans Classic Logo Baskılı Tişört",
+    "brandId": "b6",
+    "brandName": "Vans",
+    "categoryId": "c6",
+    "categorySlug": "tisort",
+    "price": 1110,
+    "description": "Vans imzalı Classic Logo Baskılı Tişört, tişört kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/hoodie-grey.png"
+      "/images/tshirt-black.png"
     ],
     "variants": [
       {
@@ -1372,19 +3012,19 @@
     "isFeatured": false
   },
   {
-    "id": "p25",
-    "slug": "the-north-face-drew-peak-pullover-hoodie-25",
-    "name": "The North Face Drew Peak Pullover Hoodie",
+    "id": "p55",
+    "slug": "the-north-face-simple-dome-pamuklu-ti-rt-55",
+    "name": "The North Face Simple Dome Pamuklu Tişört",
     "brandId": "b8",
     "brandName": "The North Face",
-    "categoryId": "c5",
-    "categorySlug": "sweatshirt-hoodie",
-    "price": 3060,
-    "originalPrice": 3600,
+    "categoryId": "c6",
+    "categorySlug": "tisort",
+    "price": 1046,
+    "originalPrice": 1230,
     "discountRate": 15,
-    "description": "The North Face imzalı Drew Peak Pullover Hoodie, sweatshirt & hoodie kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "description": "The North Face imzalı Simple Dome Pamuklu Tişört, tişört kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/hoodie-black.png"
+      "/images/tshirt-white.png"
     ],
     "variants": [
       {
@@ -1418,17 +3058,17 @@
     "isFeatured": false
   },
   {
-    "id": "p26",
-    "slug": "nike-sportswear-club-basic-ti-rt-26",
-    "name": "Nike Sportswear Club Basic Tişört",
-    "brandId": "b1",
-    "brandName": "Nike",
+    "id": "p56",
+    "slug": "new-balance-essentials-stacked-logo-ti-rt-56",
+    "name": "New Balance Essentials Stacked Logo Tişört",
+    "brandId": "b4",
+    "brandName": "New Balance",
     "categoryId": "c6",
     "categorySlug": "tisort",
-    "price": 750,
-    "description": "Nike imzalı Sportswear Club Basic Tişört, tişört kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "price": 1350,
+    "description": "New Balance imzalı Essentials Stacked Logo Tişört, tişört kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/tshirt-white.png"
+      "/images/tshirt-black.png"
     ],
     "variants": [
       {
@@ -1458,21 +3098,21 @@
     ],
     "rating": 4.5,
     "reviewCount": 36,
-    "isNew": true,
-    "isFeatured": true
+    "isNew": false,
+    "isFeatured": false
   },
   {
-    "id": "p27",
-    "slug": "adidas-originals-adicolor-3-stripes-ti-rt-27",
-    "name": "Adidas Originals Adicolor 3-Stripes Tişört",
-    "brandId": "b3",
-    "brandName": "Adidas",
+    "id": "p57",
+    "slug": "puma-downtime-graphic-ti-rt-57",
+    "name": "Puma Downtime Graphic Tişört",
+    "brandId": "b5",
+    "brandName": "Puma",
     "categoryId": "c6",
     "categorySlug": "tisort",
-    "price": 950,
-    "description": "Adidas imzalı Originals Adicolor 3-Stripes Tişört, tişört kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "price": 1470,
+    "description": "Puma imzalı Downtime Graphic Tişört, tişört kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/tshirt-black.png"
+      "/images/tshirt-white.png"
     ],
     "variants": [
       {
@@ -1506,19 +3146,19 @@
     "isFeatured": false
   },
   {
-    "id": "p28",
-    "slug": "jordan-flight-essentials-oversize-ti-rt-28",
-    "name": "Jordan Flight Essentials Oversize Tişört",
-    "brandId": "b2",
-    "brandName": "Jordan",
+    "id": "p58",
+    "slug": "converse-chuck-patch-relaxed-ti-rt-58",
+    "name": "Converse Chuck Patch Relaxed Tişört",
+    "brandId": "b7",
+    "brandName": "Converse",
     "categoryId": "c6",
     "categorySlug": "tisort",
-    "price": 978,
-    "originalPrice": 1150,
+    "price": 1352,
+    "originalPrice": 1590,
     "discountRate": 15,
-    "description": "Jordan imzalı Flight Essentials Oversize Tişört, tişört kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "description": "Converse imzalı Chuck Patch Relaxed Tişört, tişört kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/tshirt-white.png"
+      "/images/tshirt-black.png"
     ],
     "variants": [
       {
@@ -1552,17 +3192,17 @@
     "isFeatured": false
   },
   {
-    "id": "p29",
-    "slug": "vans-classic-logo-bask-l-ti-rt-29",
-    "name": "Vans Classic Logo Baskılı Tişört",
-    "brandId": "b6",
-    "brandName": "Vans",
+    "id": "p59",
+    "slug": "nike-solo-swoosh-heavyweight-ti-rt-59",
+    "name": "Nike Solo Swoosh Heavyweight Tişört",
+    "brandId": "b1",
+    "brandName": "Nike",
     "categoryId": "c6",
     "categorySlug": "tisort",
-    "price": 1350,
-    "description": "Vans imzalı Classic Logo Baskılı Tişört, tişört kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "price": 1710,
+    "description": "Nike imzalı Solo Swoosh Heavyweight Tişört, tişört kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/tshirt-black.png"
+      "/images/tshirt-white.png"
     ],
     "variants": [
       {
@@ -1596,17 +3236,17 @@
     "isFeatured": false
   },
   {
-    "id": "p30",
-    "slug": "the-north-face-simple-dome-pamuklu-ti-rt-30",
-    "name": "The North Face Simple Dome Pamuklu Tişört",
-    "brandId": "b8",
-    "brandName": "The North Face",
+    "id": "p60",
+    "slug": "adidas-trefoil-box-tee-ti-rt-60",
+    "name": "Adidas Trefoil Box Tee Tişört",
+    "brandId": "b3",
+    "brandName": "Adidas",
     "categoryId": "c6",
     "categorySlug": "tisort",
-    "price": 1550,
-    "description": "The North Face imzalı Simple Dome Pamuklu Tişört, tişört kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "price": 1830,
+    "description": "Adidas imzalı Trefoil Box Tee Tişört, tişört kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/tshirt-white.png"
+      "/images/tshirt-black.png"
     ],
     "variants": [
       {
@@ -1640,8 +3280,8 @@
     "isFeatured": false
   },
   {
-    "id": "p31",
-    "slug": "nike-tech-fleece-jogger-e-ofman-alt-31",
+    "id": "p61",
+    "slug": "nike-tech-fleece-jogger-e-ofman-alt-61",
     "name": "Nike Tech Fleece Jogger Eşofman Altı",
     "brandId": "b1",
     "brandName": "Nike",
@@ -1686,14 +3326,14 @@
     "isFeatured": true
   },
   {
-    "id": "p32",
-    "slug": "adidas-firebird-track-pant-32",
+    "id": "p62",
+    "slug": "adidas-firebird-track-pant-62",
     "name": "Adidas Firebird Track Pant",
     "brandId": "b3",
     "brandName": "Adidas",
     "categoryId": "c7",
     "categorySlug": "esofman-alti",
-    "price": 2050,
+    "price": 1850,
     "description": "Adidas imzalı Firebird Track Pant, eşofman altı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
       "/images/joggers-black.png"
@@ -1726,18 +3366,18 @@
     ],
     "rating": 4.1,
     "reviewCount": 9,
-    "isNew": false,
+    "isNew": true,
     "isFeatured": false
   },
   {
-    "id": "p33",
-    "slug": "puma-t7-iconic-e-ofman-alt-33",
+    "id": "p63",
+    "slug": "puma-t7-iconic-e-ofman-alt-63",
     "name": "Puma T7 Iconic Eşofman Altı",
     "brandId": "b5",
     "brandName": "Puma",
     "categoryId": "c7",
     "categorySlug": "esofman-alti",
-    "price": 2450,
+    "price": 2050,
     "description": "Puma imzalı T7 Iconic Eşofman Altı, eşofman altı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
       "/images/joggers-grey.png"
@@ -1774,15 +3414,15 @@
     "isFeatured": false
   },
   {
-    "id": "p34",
-    "slug": "jordan-essentials-fleece-pant-34",
+    "id": "p64",
+    "slug": "jordan-essentials-fleece-pant-64",
     "name": "Jordan Essentials Fleece Pant",
     "brandId": "b2",
     "brandName": "Jordan",
     "categoryId": "c7",
     "categorySlug": "esofman-alti",
-    "price": 2423,
-    "originalPrice": 2850,
+    "price": 1913,
+    "originalPrice": 2250,
     "discountRate": 15,
     "description": "Jordan imzalı Essentials Fleece Pant, eşofman altı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
@@ -1820,14 +3460,14 @@
     "isFeatured": false
   },
   {
-    "id": "p35",
-    "slug": "new-balance-athletics-heavyweight-jogger-35",
+    "id": "p65",
+    "slug": "new-balance-athletics-heavyweight-jogger-65",
     "name": "New Balance Athletics Heavyweight Jogger",
     "brandId": "b4",
     "brandName": "New Balance",
     "categoryId": "c7",
     "categorySlug": "esofman-alti",
-    "price": 3250,
+    "price": 2450,
     "description": "New Balance imzalı Athletics Heavyweight Jogger, eşofman altı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
       "/images/joggers-grey.png"
@@ -1864,17 +3504,17 @@
     "isFeatured": false
   },
   {
-    "id": "p36",
-    "slug": "the-north-face-1996-retro-nuptse-i-me-mont-36",
-    "name": "The North Face 1996 Retro Nuptse Şişme Mont",
+    "id": "p66",
+    "slug": "the-north-face-fine-box-jogger-e-ofman-alt-66",
+    "name": "The North Face Fine Box Jogger Eşofman Altı",
     "brandId": "b8",
     "brandName": "The North Face",
-    "categoryId": "c8",
-    "categorySlug": "ceket-mont",
-    "price": 3400,
-    "description": "The North Face imzalı 1996 Retro Nuptse Şişme Mont, ceket & mont kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "categoryId": "c7",
+    "categorySlug": "esofman-alti",
+    "price": 2650,
+    "description": "The North Face imzalı Fine Box Jogger Eşofman Altı, eşofman altı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/jacket-black.png"
+      "/images/joggers-black.png"
     ],
     "variants": [
       {
@@ -1904,23 +3544,23 @@
     ],
     "rating": 4.5,
     "reviewCount": 21,
-    "isNew": true,
-    "isFeatured": true
+    "isNew": false,
+    "isFeatured": false
   },
   {
-    "id": "p37",
-    "slug": "the-north-face-antora-r-zgarl-k-ceket-37",
-    "name": "The North Face Antora Rüzgarlık Ceket",
-    "brandId": "b8",
-    "brandName": "The North Face",
-    "categoryId": "c8",
-    "categorySlug": "ceket-mont",
-    "price": 3698,
-    "originalPrice": 4350,
+    "id": "p67",
+    "slug": "nike-club-open-hem-pant-67",
+    "name": "Nike Club Open Hem Pant",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c7",
+    "categorySlug": "esofman-alti",
+    "price": 2423,
+    "originalPrice": 2850,
     "discountRate": 15,
-    "description": "The North Face imzalı Antora Rüzgarlık Ceket, ceket & mont kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "description": "Nike imzalı Club Open Hem Pant, eşofman altı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/jacket-olive.png"
+      "/images/joggers-grey.png"
     ],
     "variants": [
       {
@@ -1954,17 +3594,17 @@
     "isFeatured": false
   },
   {
-    "id": "p38",
-    "slug": "nike-windrunner-kap-onlu-ceket-38",
-    "name": "Nike Windrunner Kapüşonlu Ceket",
-    "brandId": "b1",
-    "brandName": "Nike",
-    "categoryId": "c8",
-    "categorySlug": "ceket-mont",
-    "price": 5300,
-    "description": "Nike imzalı Windrunner Kapüşonlu Ceket, ceket & mont kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "id": "p68",
+    "slug": "adidas-beckenbauer-track-pant-68",
+    "name": "Adidas Beckenbauer Track Pant",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c7",
+    "categorySlug": "esofman-alti",
+    "price": 3050,
+    "description": "Adidas imzalı Beckenbauer Track Pant, eşofman altı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/jacket-black.png"
+      "/images/joggers-black.png"
     ],
     "variants": [
       {
@@ -1998,17 +3638,17 @@
     "isFeatured": false
   },
   {
-    "id": "p39",
-    "slug": "adidas-adicolor-classic-r-zgarl-k-39",
-    "name": "Adidas Adicolor Classic Rüzgarlık",
-    "brandId": "b3",
-    "brandName": "Adidas",
-    "categoryId": "c8",
-    "categorySlug": "ceket-mont",
-    "price": 6250,
-    "description": "Adidas imzalı Adicolor Classic Rüzgarlık, ceket & mont kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "id": "p69",
+    "slug": "vans-range-relaxed-pant-69",
+    "name": "Vans Range Relaxed Pant",
+    "brandId": "b6",
+    "brandName": "Vans",
+    "categoryId": "c7",
+    "categorySlug": "esofman-alti",
+    "price": 3250,
+    "description": "Vans imzalı Range Relaxed Pant, eşofman altı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/jacket-olive.png"
+      "/images/joggers-grey.png"
     ],
     "variants": [
       {
@@ -2042,19 +3682,19 @@
     "isFeatured": false
   },
   {
-    "id": "p40",
-    "slug": "jordan-essentials-puffer-mont-40",
-    "name": "Jordan Essentials Puffer Mont",
-    "brandId": "b2",
-    "brandName": "Jordan",
-    "categoryId": "c8",
-    "categorySlug": "ceket-mont",
-    "price": 6120,
-    "originalPrice": 7200,
+    "id": "p70",
+    "slug": "converse-standard-fit-jogger-70",
+    "name": "Converse Standard Fit Jogger",
+    "brandId": "b7",
+    "brandName": "Converse",
+    "categoryId": "c7",
+    "categorySlug": "esofman-alti",
+    "price": 2933,
+    "originalPrice": 3450,
     "discountRate": 15,
-    "description": "Jordan imzalı Essentials Puffer Mont, ceket & mont kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "description": "Converse imzalı Standard Fit Jogger, eşofman altı kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/jacket-black.png"
+      "/images/joggers-black.png"
     ],
     "variants": [
       {
@@ -2088,8 +3728,454 @@
     "isFeatured": false
   },
   {
-    "id": "p41",
-    "slug": "nike-brasilia-9-5-s-rt-antas-41",
+    "id": "p71",
+    "slug": "the-north-face-1996-retro-nuptse-i-me-mont-71",
+    "name": "The North Face 1996 Retro Nuptse Şişme Mont",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c8",
+    "categorySlug": "ceket-mont",
+    "price": 3400,
+    "description": "The North Face imzalı 1996 Retro Nuptse Şişme Mont, ceket & mont kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/jacket-black.png"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "M",
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "L",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "XL",
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 36,
+    "isNew": true,
+    "isFeatured": true
+  },
+  {
+    "id": "p72",
+    "slug": "the-north-face-antora-r-zgarl-k-ceket-72",
+    "name": "The North Face Antora Rüzgarlık Ceket",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c8",
+    "categorySlug": "ceket-mont",
+    "price": 3880,
+    "description": "The North Face imzalı Antora Rüzgarlık Ceket, ceket & mont kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/jacket-olive.png"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 16,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "M",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "L",
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "XL",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 39,
+    "isNew": true,
+    "isFeatured": false
+  },
+  {
+    "id": "p73",
+    "slug": "nike-windrunner-kap-onlu-ceket-73",
+    "name": "Nike Windrunner Kapüşonlu Ceket",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c8",
+    "categorySlug": "ceket-mont",
+    "price": 3706,
+    "originalPrice": 4360,
+    "discountRate": 15,
+    "description": "Nike imzalı Windrunner Kapüşonlu Ceket, ceket & mont kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/jacket-black.png"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 17,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "M",
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "L",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "XL",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 42,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p74",
+    "slug": "adidas-adicolor-classic-r-zgarl-k-74",
+    "name": "Adidas Adicolor Classic Rüzgarlık",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c8",
+    "categorySlug": "ceket-mont",
+    "price": 4840,
+    "description": "Adidas imzalı Adicolor Classic Rüzgarlık, ceket & mont kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/jacket-olive.png"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 18,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "M",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "L",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "XL",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 45,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p75",
+    "slug": "jordan-essentials-puffer-mont-75",
+    "name": "Jordan Essentials Puffer Mont",
+    "brandId": "b2",
+    "brandName": "Jordan",
+    "categoryId": "c8",
+    "categorySlug": "ceket-mont",
+    "price": 5320,
+    "description": "Jordan imzalı Essentials Puffer Mont, ceket & mont kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/jacket-black.png"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 19,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 48,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p76",
+    "slug": "the-north-face-denali-polar-ceket-76",
+    "name": "The North Face Denali Polar Ceket",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c8",
+    "categorySlug": "ceket-mont",
+    "price": 4930,
+    "originalPrice": 5800,
+    "discountRate": 15,
+    "description": "The North Face imzalı Denali Polar Ceket, ceket & mont kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/jacket-olive.png"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 5,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "M",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "L",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "XL",
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 6,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p77",
+    "slug": "nike-club-insulated-bomber-ceket-77",
+    "name": "Nike Club Insulated Bomber Ceket",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c8",
+    "categorySlug": "ceket-mont",
+    "price": 6280,
+    "description": "Nike imzalı Club Insulated Bomber Ceket, ceket & mont kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/jacket-black.png"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 6,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "M",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "L",
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "XL",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 9,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p78",
+    "slug": "adidas-terrex-multi-rain-jacket-78",
+    "name": "Adidas Terrex Multi Rain Jacket",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c8",
+    "categorySlug": "ceket-mont",
+    "price": 6760,
+    "description": "Adidas imzalı Terrex Multi Rain Jacket, ceket & mont kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/jacket-olive.png"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 7,
+        "color": "Gri",
+        "colorHex": "#808080"
+      },
+      {
+        "size": "M",
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "L",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "XL",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 12,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p79",
+    "slug": "puma-classics-coach-ceket-79",
+    "name": "Puma Classics Coach Ceket",
+    "brandId": "b5",
+    "brandName": "Puma",
+    "categoryId": "c8",
+    "categorySlug": "ceket-mont",
+    "price": 6154,
+    "originalPrice": 7240,
+    "discountRate": 15,
+    "description": "Puma imzalı Classics Coach Ceket, ceket & mont kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/jacket-black.png"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 8,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      },
+      {
+        "size": "M",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "L",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "XL",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 15,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p80",
+    "slug": "vans-torrey-waterproof-ceket-80",
+    "name": "Vans Torrey Waterproof Ceket",
+    "brandId": "b6",
+    "brandName": "Vans",
+    "categoryId": "c8",
+    "categorySlug": "ceket-mont",
+    "price": 7720,
+    "description": "Vans imzalı Torrey Waterproof Ceket, ceket & mont kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/jacket-olive.png"
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "stock": 9,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      },
+      {
+        "size": "M",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      },
+      {
+        "size": "L",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      },
+      {
+        "size": "XL",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 18,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p81",
+    "slug": "nike-brasilia-9-5-s-rt-antas-81",
     "name": "Nike Brasilia 9.5 Sırt Çantası",
     "brandId": "b1",
     "brandName": "Nike",
@@ -2103,28 +4189,162 @@
     "variants": [
       {
         "size": "Tek Beden",
-        "stock": 15,
+        "stock": 10,
         "color": "Siyah",
         "colorHex": "#111111"
       }
     ],
     "rating": 4,
-    "reviewCount": 36,
+    "reviewCount": 21,
     "isNew": true,
     "isFeatured": true
   },
   {
-    "id": "p42",
-    "slug": "the-north-face-borealis-classic-s-rt-antas-42",
+    "id": "p82",
+    "slug": "the-north-face-borealis-classic-s-rt-antas-82",
     "name": "The North Face Borealis Classic Sırt Çantası",
     "brandId": "b8",
     "brandName": "The North Face",
     "categoryId": "c9",
     "categorySlug": "canta",
-    "price": 1400,
+    "price": 1012,
+    "originalPrice": 1190,
+    "discountRate": 15,
     "description": "The North Face imzalı Borealis Classic Sırt Çantası, çanta kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
       "/images/bag-grey.png"
+    ],
+    "variants": [
+      {
+        "size": "Tek Beden",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 24,
+    "isNew": true,
+    "isFeatured": false
+  },
+  {
+    "id": "p83",
+    "slug": "vans-old-skool-iii-s-rt-antas-83",
+    "name": "Vans Old Skool III Sırt Çantası",
+    "brandId": "b6",
+    "brandName": "Vans",
+    "categoryId": "c9",
+    "categorySlug": "canta",
+    "price": 1430,
+    "description": "Vans imzalı Old Skool III Sırt Çantası, çanta kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/backpack-black.png"
+    ],
+    "variants": [
+      {
+        "size": "Tek Beden",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 27,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p84",
+    "slug": "adidas-originals-bel-antas-84",
+    "name": "Adidas Originals Bel Çantası",
+    "brandId": "b3",
+    "brandName": "Adidas",
+    "categoryId": "c9",
+    "categorySlug": "canta",
+    "price": 1670,
+    "description": "Adidas imzalı Originals Bel Çantası, çanta kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/bag-grey.png"
+    ],
+    "variants": [
+      {
+        "size": "Tek Beden",
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 30,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p85",
+    "slug": "nike-heritage-crossbody-omuz-antas-85",
+    "name": "Nike Heritage Crossbody Omuz Çantası",
+    "brandId": "b1",
+    "brandName": "Nike",
+    "categoryId": "c9",
+    "categorySlug": "canta",
+    "price": 1624,
+    "originalPrice": 1910,
+    "discountRate": 15,
+    "description": "Nike imzalı Heritage Crossbody Omuz Çantası, çanta kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/backpack-black.png"
+    ],
+    "variants": [
+      {
+        "size": "Tek Beden",
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 33,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p86",
+    "slug": "the-north-face-jester-g-nl-k-s-rt-antas-86",
+    "name": "The North Face Jester Günlük Sırt Çantası",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c9",
+    "categorySlug": "canta",
+    "price": 2150,
+    "description": "The North Face imzalı Jester Günlük Sırt Çantası, çanta kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/bag-grey.png"
+    ],
+    "variants": [
+      {
+        "size": "Tek Beden",
+        "stock": 15,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 36,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p87",
+    "slug": "jordan-monogram-duffle-spor-antas-87",
+    "name": "Jordan Monogram Duffle Spor Çantası",
+    "brandId": "b2",
+    "brandName": "Jordan",
+    "categoryId": "c9",
+    "categorySlug": "canta",
+    "price": 2390,
+    "description": "Jordan imzalı Monogram Duffle Spor Çantası, çanta kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/backpack-black.png"
     ],
     "variants": [
       {
@@ -2134,25 +4354,25 @@
         "colorHex": "#F5F5F5"
       }
     ],
-    "rating": 4.1,
+    "rating": 4.6,
     "reviewCount": 39,
     "isNew": false,
     "isFeatured": false
   },
   {
-    "id": "p43",
-    "slug": "vans-old-skool-iii-s-rt-antas-43",
-    "name": "Vans Old Skool III Sırt Çantası",
-    "brandId": "b6",
-    "brandName": "Vans",
+    "id": "p88",
+    "slug": "adidas-adicolor-classic-s-rt-antas-88",
+    "name": "Adidas Adicolor Classic Sırt Çantası",
+    "brandId": "b3",
+    "brandName": "Adidas",
     "categoryId": "c9",
     "categorySlug": "canta",
-    "price": 1573,
-    "originalPrice": 1850,
+    "price": 2236,
+    "originalPrice": 2630,
     "discountRate": 15,
-    "description": "Vans imzalı Old Skool III Sırt Çantası, çanta kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "description": "Adidas imzalı Adicolor Classic Sırt Çantası, çanta kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/backpack-black.png"
+      "/images/bag-grey.png"
     ],
     "variants": [
       {
@@ -2162,23 +4382,23 @@
         "colorHex": "#808080"
       }
     ],
-    "rating": 4.2,
+    "rating": 4.7,
     "reviewCount": 42,
     "isNew": false,
     "isFeatured": false
   },
   {
-    "id": "p44",
-    "slug": "adidas-originals-bel-antas-44",
-    "name": "Adidas Originals Bel Çantası",
-    "brandId": "b3",
-    "brandName": "Adidas",
+    "id": "p89",
+    "slug": "puma-phase-small-spor-antas-89",
+    "name": "Puma Phase Small Spor Çantası",
+    "brandId": "b5",
+    "brandName": "Puma",
     "categoryId": "c9",
     "categorySlug": "canta",
-    "price": 2300,
-    "description": "Adidas imzalı Originals Bel Çantası, çanta kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "price": 2870,
+    "description": "Puma imzalı Phase Small Spor Çantası, çanta kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/bag-grey.png"
+      "/images/backpack-black.png"
     ],
     "variants": [
       {
@@ -2188,23 +4408,23 @@
         "colorHex": "#1B2A4A"
       }
     ],
-    "rating": 4.3,
+    "rating": 4.8,
     "reviewCount": 45,
     "isNew": false,
     "isFeatured": false
   },
   {
-    "id": "p45",
-    "slug": "nike-heritage-crossbody-omuz-antas-45",
-    "name": "Nike Heritage Crossbody Omuz Çantası",
-    "brandId": "b1",
-    "brandName": "Nike",
+    "id": "p90",
+    "slug": "converse-go-2-backpack-s-rt-antas-90",
+    "name": "Converse Go 2 Backpack Sırt Çantası",
+    "brandId": "b7",
+    "brandName": "Converse",
     "categoryId": "c9",
     "categorySlug": "canta",
-    "price": 2750,
-    "description": "Nike imzalı Heritage Crossbody Omuz Çantası, çanta kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "price": 3110,
+    "description": "Converse imzalı Go 2 Backpack Sırt Çantası, çanta kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
-      "/images/backpack-black.png"
+      "/images/bag-grey.png"
     ],
     "variants": [
       {
@@ -2214,14 +4434,14 @@
         "colorHex": "#C62828"
       }
     ],
-    "rating": 4.4,
+    "rating": 4.9,
     "reviewCount": 48,
     "isNew": false,
     "isFeatured": false
   },
   {
-    "id": "p46",
-    "slug": "nike-futura-wash-cap-apka-46",
+    "id": "p91",
+    "slug": "nike-futura-wash-cap-apka-91",
     "name": "Nike Futura Wash Cap Şapka",
     "brandId": "b1",
     "brandName": "Nike",
@@ -2242,20 +4462,20 @@
         "colorHex": "#111111"
       }
     ],
-    "rating": 4.5,
+    "rating": 4,
     "reviewCount": 6,
     "isNew": true,
     "isFeatured": true
   },
   {
-    "id": "p47",
-    "slug": "the-north-face-logo-box-cuffed-bere-47",
+    "id": "p92",
+    "slug": "the-north-face-logo-box-cuffed-bere-92",
     "name": "The North Face Logo Box Cuffed Bere",
     "brandId": "b8",
     "brandName": "The North Face",
     "categoryId": "c10",
     "categorySlug": "sapka-aksesuar",
-    "price": 650,
+    "price": 560,
     "description": "The North Face imzalı Logo Box Cuffed Bere, şapka & aksesuar kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
       "/images/beanie-black.png"
@@ -2268,20 +4488,20 @@
         "colorHex": "#F5F5F5"
       }
     ],
-    "rating": 4.6,
+    "rating": 4.1,
     "reviewCount": 9,
-    "isNew": false,
+    "isNew": true,
     "isFeatured": false
   },
   {
-    "id": "p48",
-    "slug": "adidas-trefoil-baseball-cap-48",
+    "id": "p93",
+    "slug": "adidas-trefoil-baseball-cap-93",
     "name": "Adidas Trefoil Baseball Cap",
     "brandId": "b3",
     "brandName": "Adidas",
     "categoryId": "c10",
     "categorySlug": "sapka-aksesuar",
-    "price": 850,
+    "price": 670,
     "description": "Adidas imzalı Trefoil Baseball Cap, şapka & aksesuar kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
       "/images/cap-black.png"
@@ -2294,21 +4514,21 @@
         "colorHex": "#808080"
       }
     ],
-    "rating": 4.7,
+    "rating": 4.2,
     "reviewCount": 12,
     "isNew": false,
     "isFeatured": false
   },
   {
-    "id": "p49",
-    "slug": "nike-everyday-cushioned-3-l-orap-49",
+    "id": "p94",
+    "slug": "nike-everyday-cushioned-3-l-orap-94",
     "name": "Nike Everyday Cushioned 3'lü Çorap",
     "brandId": "b1",
     "brandName": "Nike",
     "categoryId": "c10",
     "categorySlug": "sapka-aksesuar",
-    "price": 893,
-    "originalPrice": 1050,
+    "price": 663,
+    "originalPrice": 780,
     "discountRate": 15,
     "description": "Nike imzalı Everyday Cushioned 3'lü Çorap, şapka & aksesuar kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
@@ -2322,20 +4542,20 @@
         "colorHex": "#1B2A4A"
       }
     ],
-    "rating": 4.8,
+    "rating": 4.3,
     "reviewCount": 15,
     "isNew": false,
     "isFeatured": false
   },
   {
-    "id": "p50",
-    "slug": "converse-tipoff-chuck-patch-bere-50",
+    "id": "p95",
+    "slug": "converse-tipoff-chuck-patch-bere-95",
     "name": "Converse Tipoff Chuck Patch Bere",
     "brandId": "b7",
     "brandName": "Converse",
     "categoryId": "c10",
     "categorySlug": "sapka-aksesuar",
-    "price": 1250,
+    "price": 890,
     "description": "Converse imzalı Tipoff Chuck Patch Bere, şapka & aksesuar kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
     "images": [
       "/images/cap-black.png"
@@ -2348,8 +4568,142 @@
         "colorHex": "#C62828"
       }
     ],
-    "rating": 4.9,
+    "rating": 4.4,
     "reviewCount": 18,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p96",
+    "slug": "jordan-jumpman-classic99-apka-96",
+    "name": "Jordan Jumpman Classic99 Şapka",
+    "brandId": "b2",
+    "brandName": "Jordan",
+    "categoryId": "c10",
+    "categorySlug": "sapka-aksesuar",
+    "price": 1000,
+    "description": "Jordan imzalı Jumpman Classic99 Şapka, şapka & aksesuar kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/beanie-black.png"
+    ],
+    "variants": [
+      {
+        "size": "Tek Beden",
+        "stock": 10,
+        "color": "Siyah",
+        "colorHex": "#111111"
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 21,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p97",
+    "slug": "the-north-face-horizon-breeze-bucket-apka-97",
+    "name": "The North Face Horizon Breeze Bucket Şapka",
+    "brandId": "b8",
+    "brandName": "The North Face",
+    "categoryId": "c10",
+    "categorySlug": "sapka-aksesuar",
+    "price": 944,
+    "originalPrice": 1110,
+    "discountRate": 15,
+    "description": "The North Face imzalı Horizon Breeze Bucket Şapka, şapka & aksesuar kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/cap-black.png"
+    ],
+    "variants": [
+      {
+        "size": "Tek Beden",
+        "stock": 11,
+        "color": "Beyaz",
+        "colorHex": "#F5F5F5"
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 24,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p98",
+    "slug": "vans-core-basics-beanie-bere-98",
+    "name": "Vans Core Basics Beanie Bere",
+    "brandId": "b6",
+    "brandName": "Vans",
+    "categoryId": "c10",
+    "categorySlug": "sapka-aksesuar",
+    "price": 1220,
+    "description": "Vans imzalı Core Basics Beanie Bere, şapka & aksesuar kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/beanie-black.png"
+    ],
+    "variants": [
+      {
+        "size": "Tek Beden",
+        "stock": 12,
+        "color": "Gri",
+        "colorHex": "#808080"
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 27,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p99",
+    "slug": "new-balance-linear-knit-bere-99",
+    "name": "New Balance Linear Knit Bere",
+    "brandId": "b4",
+    "brandName": "New Balance",
+    "categoryId": "c10",
+    "categorySlug": "sapka-aksesuar",
+    "price": 1330,
+    "description": "New Balance imzalı Linear Knit Bere, şapka & aksesuar kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/cap-black.png"
+    ],
+    "variants": [
+      {
+        "size": "Tek Beden",
+        "stock": 13,
+        "color": "Lacivert",
+        "colorHex": "#1B2A4A"
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 30,
+    "isNew": false,
+    "isFeatured": false
+  },
+  {
+    "id": "p100",
+    "slug": "puma-archive-logo-baseball-cap-100",
+    "name": "Puma Archive Logo Baseball Cap",
+    "brandId": "b5",
+    "brandName": "Puma",
+    "categoryId": "c10",
+    "categorySlug": "sapka-aksesuar",
+    "price": 1224,
+    "originalPrice": 1440,
+    "discountRate": 15,
+    "description": "Puma imzalı Archive Logo Baseball Cap, şapka & aksesuar kategorisinde günlük konfor ve sokak stilini bir araya getirir.",
+    "images": [
+      "/images/beanie-black.png"
+    ],
+    "variants": [
+      {
+        "size": "Tek Beden",
+        "stock": 14,
+        "color": "Kırmızı",
+        "colorHex": "#C62828"
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 33,
     "isNew": false,
     "isFeatured": false
   }
