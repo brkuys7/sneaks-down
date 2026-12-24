@@ -3,7 +3,7 @@
     "id": "bn1",
     "title": "Yeni Sezon Sneaker Koleksiyonu",
     "subtitle": "Sokak stilini yansıtan en yeni silüetler stoklarda.",
-    "image": "https://picsum.photos/seed/hero-sneaker-1/1400/550",
+    "image": "/images/sneaker-white.png",
     "link": "/kategori/sneaker",
     "ctaText": "Koleksiyonu Keşfet"
   },
@@ -11,7 +11,7 @@
     "id": "bn2",
     "title": "Jordan & Basketbol Efsaneleri",
     "subtitle": "Saha ruhunu sokağa taşıyan ikonik modeller.",
-    "image": "https://picsum.photos/seed/hero-jordan-2/1400/550",
+    "image": "/images/sneaker-black-red.png",
     "link": "/marka/jordan",
     "ctaText": "Jordan Modelleri"
   }
