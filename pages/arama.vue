@@ -11,18 +11,16 @@ await useAsyncData(
   () => `search-${query.value}`,
   async () => {
     if (query.value) {
-      await catalogStore.searchProducts(query.value);
+      await catalogStore.fetchProducts({ q: query.value, limit: 100 });
     } else {
-      await catalogStore.fetchFeaturedProducts();
+      await catalogStore.fetchProducts({ limit: 100 });
     }
     return true;
   },
   { watch: [query] }
 );
 
-const results = computed(() =>
-  query.value ? catalogStore.searchResults : catalogStore.featuredProducts
-);
+const results = computed(() => catalogStore.products);
 </script>
 
 <template>

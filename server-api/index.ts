@@ -74,7 +74,7 @@ app.get('/api/products', (req: Request, res: Response) => {
   }
 
   const pageNum = Math.max(1, Number(page) || 1);
-  const limitNum = Math.max(1, Math.min(50, Number(limit) || 12));
+  const limitNum = Math.max(1, Math.min(200, Number(limit) || 12));
   const start = (pageNum - 1) * limitNum;
   const paginated = filtered.slice(start, start + limitNum);
 
