@@ -10,6 +10,8 @@ export const useCartStore = defineStore('cart', {
       state.items.reduce((sum, item) => sum + item.quantity, 0),
     subtotal: (state): number =>
       state.items.reduce((sum, item) => sum + item.price * item.quantity, 0),
+    totalPrice: (state): number =>
+      state.items.reduce((sum, item) => sum + item.price * item.quantity, 0),
     isEmpty: (state): boolean => state.items.length === 0,
   },
   actions: {

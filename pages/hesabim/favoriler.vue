@@ -19,7 +19,7 @@ interface ApiProductsResponse {
 const favoritesStore = useFavoritesStore();
 
 const { data: apiResponse } = await useFetch<ApiProductsResponse>(
-  'http://localhost:3001/api/products?limit=50'
+  'http://localhost:3001/api/products?limit=100'
 );
 
 const favoriteProducts = computed(() => {
@@ -67,7 +67,7 @@ const favoriteProducts = computed(() => {
             <button
               type="button"
               class="text-xs font-medium text-red-600 hover:underline"
-              @click="favoritesStore.toggleFavorite(product.id)"
+              @click="favoritesStore.removeFavorite(product.id)"
             >
               Kaldır
             </button>

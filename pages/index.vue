@@ -49,7 +49,7 @@ await useAsyncData('home-data', async () => {
       </div>
       <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-5">
         <NuxtLink
-          v-for="cat in catalogStore.categories.slice(0, 5)"
+          v-for="cat in catalogStore.categories"
           :key="cat.id"
           :to="`/kategori/${cat.slug}`"
           class="group overflow-hidden rounded-lg border border-neutral-200 bg-white p-4 text-center transition-colors hover:border-black"
