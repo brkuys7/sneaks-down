@@ -11,7 +11,7 @@ await useAsyncData(
   () => `search-${query.value}`,
   async () => {
     if (query.value) {
-      await catalogStore.fetchProducts({ q: query.value, limit: 100 });
+      await catalogStore.fetchProducts({ search: query.value, limit: 100 });
     } else {
       await catalogStore.fetchProducts({ limit: 100 });
     }

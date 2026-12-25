@@ -83,6 +83,8 @@ const categoryCatalog: Record<
       '/images/basketball-white-blue.png',
       '/images/sneaker-black-red.png',
       '/images/sneaker-high-top.png',
+      '/images/basketball-black-silver.png',
+      '/images/basketball-white-green.png',
     ],
   },
   'kosu-ayakkabisi': {
@@ -104,6 +106,9 @@ const categoryCatalog: Record<
     images: [
       '/images/running-neon.png',
       '/images/sneaker-grey-run.png',
+      '/images/running-white-blue.png',
+      '/images/running-coral-white.png',
+      '/images/running-black-white.png',
     ],
   },
   'bot-outdoor': {
@@ -125,6 +130,9 @@ const categoryCatalog: Record<
     images: [
       '/images/boot-brown.png',
       '/images/boot-black.png',
+      '/images/boot-grey.png',
+      '/images/boot-tan-suede.png',
+      '/images/boot-olive-black.png',
     ],
   },
   'sweatshirt-hoodie': {
@@ -143,7 +151,13 @@ const categoryCatalog: Record<
     sizes: ['S', 'M', 'L', 'XL'],
     minPrice: 1800,
     stepPrice: 220,
-    images: ['/images/hoodie-black.png', '/images/hoodie-grey.png'],
+    images: [
+      '/images/hoodie-black.png',
+      '/images/hoodie-grey.png',
+      '/images/hoodie-olive.png',
+      '/images/hoodie-navy.png',
+      '/images/hoodie-cream-zip.png',
+    ],
   },
   tisort: {
     items: [
@@ -161,7 +175,13 @@ const categoryCatalog: Record<
     sizes: ['S', 'M', 'L', 'XL'],
     minPrice: 750,
     stepPrice: 120,
-    images: ['/images/tshirt-white.png', '/images/tshirt-black.png'],
+    images: [
+      '/images/tshirt-white.png',
+      '/images/tshirt-black.png',
+      '/images/tshirt-beige.png',
+      '/images/tshirt-charcoal.png',
+      '/images/tshirt-green.png',
+    ],
   },
   'esofman-alti': {
     items: [
@@ -179,7 +199,11 @@ const categoryCatalog: Record<
     sizes: ['S', 'M', 'L', 'XL'],
     minPrice: 1650,
     stepPrice: 200,
-    images: ['/images/joggers-grey.png', '/images/joggers-black.png'],
+    images: [
+      '/images/joggers-grey.png',
+      '/images/joggers-black.png',
+      '/images/joggers-navy.png',
+    ],
   },
   'ceket-mont': {
     items: [
@@ -197,7 +221,11 @@ const categoryCatalog: Record<
     sizes: ['S', 'M', 'L', 'XL'],
     minPrice: 3400,
     stepPrice: 480,
-    images: ['/images/jacket-black.png', '/images/jacket-olive.png'],
+    images: [
+      '/images/jacket-black.png',
+      '/images/jacket-olive.png',
+      '/images/jacket-grey.png',
+    ],
   },
   canta: {
     items: [
@@ -215,7 +243,11 @@ const categoryCatalog: Record<
     sizes: ['Tek Beden'],
     minPrice: 950,
     stepPrice: 240,
-    images: ['/images/backpack-black.png', '/images/bag-grey.png'],
+    images: [
+      '/images/backpack-black.png',
+      '/images/bag-grey.png',
+      '/images/bag-olive.png',
+    ],
   },
   'sapka-aksesuar': {
     items: [
@@ -233,7 +265,11 @@ const categoryCatalog: Record<
     sizes: ['Tek Beden'],
     minPrice: 450,
     stepPrice: 110,
-    images: ['/images/cap-black.png', '/images/beanie-black.png'],
+    images: [
+      '/images/cap-black.png',
+      '/images/beanie-black.png',
+      '/images/cap-white.png',
+    ],
   },
 };
 
