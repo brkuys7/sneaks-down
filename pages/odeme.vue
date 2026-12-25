@@ -28,7 +28,38 @@ function handleSubmit(): void {
     return;
   }
   errorMsg.value = '';
-  orderCode.value = `SD-${Math.floor(100000 + Math.random() * 900000)}`;
+  const code = `SD-${Math.floor(100000 + Math.random() * 900000)}`;
+  orderCode.value = code;
+
+  const newOrder = {
+    id: code,
+    date: new Date().toLocaleDateString('tr-TR', {
+      day: '2-digit',
+      month: '2-digit',
+      year: 'numeric',
+    }),
+    status: 'Hazırlanıyor',
+    total: grandTotal.value,
+    itemCount: cartStore.totalItems,
+    items: cartStore.items.map((item) => ({ ...item })),
+    shipping: {
+      fullName: form.fullName,
+      city: form.city,
+      address: form.address,
+    },
+  };
+
+  if (import.meta.client) {
+    try {
+      const existing = JSON.parse(localStorage.getItem('sneaks_orders') || '[]');
+      const list = Array.isArray(existing) ? existing : [];
+      list.unshift(newOrder);
+      localStorage.setItem('sneaks_orders', JSON.stringify(list));
+    } catch {
+      localStorage.setItem('sneaks_orders', JSON.stringify([newOrder]));
+    }
+  }
+
   orderCompleted.value = true;
   cartStore.clearCart();
 }

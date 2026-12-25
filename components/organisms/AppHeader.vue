@@ -1,12 +1,19 @@
 <script setup lang="ts">
+import { useAuthStore } from '../../stores/auth';
 import { useCartStore } from '../../stores/cart';
 import { useFavoritesStore } from '../../stores/favorites';
 import { useUiStore } from '../../stores/ui';
 import SearchBar from '../molecules/SearchBar.vue';
 
+const authStore = useAuthStore();
 const cartStore = useCartStore();
 const favoritesStore = useFavoritesStore();
 const uiStore = useUiStore();
+
+const handleLogout = async () => {
+  authStore.logout();
+  await navigateTo('/');
+};
 </script>
 
 <template>
@@ -54,7 +61,23 @@ const uiStore = useUiStore();
           </span>
         </button>
 
+        <template v-if="authStore.isAuthenticated">
+          <NuxtLink
+            to="/hesabim"
+            class="rounded-md bg-black px-3 py-1.5 text-xs font-semibold text-white hover:bg-neutral-800"
+          >
+            Hesabım
+          </NuxtLink>
+          <button
+            type="button"
+            class="rounded-md border border-neutral-300 px-3 py-1.5 text-xs font-semibold text-neutral-700 hover:border-black hover:text-black"
+            @click="handleLogout"
+          >
+            Çıkış
+          </button>
+        </template>
         <NuxtLink
+          v-else
           to="/giris"
           class="rounded-md border border-neutral-300 px-3 py-1.5 text-xs font-semibold text-neutral-800 hover:border-black hover:text-black"
         >
