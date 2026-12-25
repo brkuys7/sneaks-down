@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { useCatalogStore } from '../../stores/catalog';
 import { useCartStore } from '../../stores/cart';
 import { useFavoritesStore } from '../../stores/favorites';
 import { useUiStore } from '../../stores/ui';
@@ -7,43 +6,85 @@ import BaseButton from '../../components/atoms/BaseButton.vue';
 import BasePrice from '../../components/atoms/BasePrice.vue';
 import BaseBadge from '../../components/atoms/BaseBadge.vue';
 
+interface ProductVariant {
+  size: number | string;
+  stock: number;
+  color: string;
+  colorHex?: string;
+}
+
+interface ProductDetail {
+  id: string;
+  slug: string;
+  name: string;
+  brandName: string;
+  categorySlug: string;
+  price: number;
+  originalPrice?: number;
+  discountRate?: number;
+  description?: string;
+  images: string[];
+  variants: ProductVariant[];
+  isNew?: boolean;
+}
+
+interface ApiProductResponse {
+  success: boolean;
+  data: ProductDetail;
+}
+
 const route = useRoute();
-const catalogStore = useCatalogStore();
 const cartStore = useCartStore();
 const favoritesStore = useFavoritesStore();
 const uiStore = useUiStore();
 
 const slug = computed(() => String(route.params.slug ?? ''));
 
-await useAsyncData(
-  () => `product-${slug.value}`,
-  async () => {
-    await catalogStore.fetchProductBySlug(slug.value);
-    return true;
-  },
+const { data: apiResponse, pending } = await useFetch<ApiProductResponse>(
+  () => `http://localhost:3001/api/products/${slug.value}`,
   { watch: [slug] }
 );
 
-const product = computed(() => catalogStore.selectedProduct);
+const product = computed(() => apiResponse.value?.data ?? null);
 
 const selectedSize = ref<string>('');
 const selectedColor = ref<string>('');
 const activeImage = ref<string>('');
 const errorMsg = ref<string>('');
 
-watchEffect(() => {
-  if (product.value) {
-    if (!selectedSize.value && product.value.sizes?.length) {
-      selectedSize.value = String(product.value.sizes[0]);
-    }
-    if (!selectedColor.value && product.value.colors?.length) {
-      selectedColor.value = String(product.value.colors[0]);
-    }
-    if (!activeImage.value) {
-      activeImage.value = product.value.images?.[0] ?? product.value.image;
-    }
-  }
+const uniqueColors = computed(() => {
+  if (!product.value?.variants) return [];
+  const seen = new Set<string>();
+  return product.value.variants.filter((v) => {
+    if (seen.has(v.color)) return false;
+    seen.add(v.color);
+    return true;
+  });
 });
+
+const uniqueSizes = computed(() => {
+  if (!product.value?.variants) return [];
+  const seen = new Set<string>();
+  return product.value.variants
+    .map((v) => String(v.size))
+    .filter((s) => {
+      if (seen.has(s)) return false;
+      seen.add(s);
+      return true;
+    });
+});
+
+watch(
+  product,
+  (val) => {
+    if (val) {
+      activeImage.value = val.images?.[0] ?? '';
+      selectedColor.value = uniqueColors.value[0]?.color ?? '';
+      selectedSize.value = uniqueSizes.value[0] ?? '';
+    }
+  },
+  { immediate: true }
+);
 
 const isFav = computed(() =>
   product.value ? favoritesStore.isFavorite(product.value.id) : false
@@ -51,7 +92,7 @@ const isFav = computed(() =>
 
 function handleAddToCart(): void {
   if (!product.value) return;
-  if (product.value.sizes?.length && !selectedSize.value) {
+  if (uniqueSizes.value.length > 0 && !selectedSize.value) {
     errorMsg.value = 'Lütfen bir beden seçin.';
     return;
   }
@@ -60,7 +101,7 @@ function handleAddToCart(): void {
     productId: product.value.id,
     name: product.value.name,
     price: product.value.price,
-    image: activeImage.value || product.value.image,
+    image: activeImage.value || product.value.images[0] || '',
     size: selectedSize.value || 'Standart',
     color: selectedColor.value || 'Standart',
     quantity: 1,
@@ -75,9 +116,17 @@ function handleToggleFavorite(): void {
 </script>
 
 <template>
-  <div v-if="product" class="space-y-8">
+  <div v-if="pending" class="py-20 text-center text-sm text-neutral-500">
+    Ürün yükleniyor...
+  </div>
+
+  <div v-else-if="product" class="space-y-8">
     <nav class="text-xs text-neutral-500">
       <NuxtLink to="/" class="hover:text-black">Ana Sayfa</NuxtLink>
+      <span class="mx-1">/</span>
+      <NuxtLink :to="`/kategori/${product.categorySlug}`" class="hover:text-black capitalize">
+        {{ product.categorySlug }}
+      </NuxtLink>
       <span class="mx-1">/</span>
       <span class="text-neutral-900">{{ product.name }}</span>
     </nav>
@@ -87,7 +136,7 @@ function handleToggleFavorite(): void {
       <div class="space-y-3">
         <div class="overflow-hidden rounded-xl border border-neutral-200 bg-white">
           <img
-            :src="activeImage || product.image"
+            :src="activeImage || product.images[0]"
             :alt="product.name"
             class="aspect-square w-full object-cover"
           />
@@ -114,12 +163,12 @@ function handleToggleFavorite(): void {
         <div>
           <div class="mb-2 flex items-center gap-2">
             <BaseBadge v-if="product.isNew" variant="new">YENİ</BaseBadge>
-            <BaseBadge v-if="product.discountPercentage" variant="sale">
-              -%{{ product.discountPercentage }}
+            <BaseBadge v-if="product.discountRate" variant="sale">
+              -%{{ product.discountRate }}
             </BaseBadge>
           </div>
           <p class="text-xs font-semibold uppercase tracking-wider text-neutral-500">
-            {{ product.brand }}
+            {{ product.brandName }}
           </p>
           <h1 class="mt-1 text-2xl font-black tracking-tight text-neutral-900 sm:text-3xl">
             {{ product.name }}
@@ -137,45 +186,50 @@ function handleToggleFavorite(): void {
         </p>
 
         <!-- Renk Seçimi -->
-        <div v-if="product.colors && product.colors.length > 0">
+        <div v-if="uniqueColors.length > 0">
           <p class="mb-2 text-xs font-bold uppercase tracking-wider text-neutral-700">
             Renk: <span class="font-normal text-neutral-500">{{ selectedColor }}</span>
           </p>
           <div class="flex flex-wrap gap-2">
             <button
-              v-for="color in product.colors"
-              :key="color"
+              v-for="c in uniqueColors"
+              :key="c.color"
               type="button"
-              class="rounded-md border px-3 py-1.5 text-xs font-medium transition-colors"
+              class="flex items-center gap-2 rounded-md border px-3 py-1.5 text-xs font-medium transition-colors"
               :class="
-                selectedColor === color
+                selectedColor === c.color
                   ? 'border-black bg-black text-white'
                   : 'border-neutral-300 bg-white text-neutral-800 hover:border-black'
               "
-              @click="selectedColor = color"
+              @click="selectedColor = c.color"
             >
-              {{ color }}
+              <span
+                v-if="c.colorHex"
+                class="h-3 w-3 rounded-full border border-neutral-300"
+                :style="{ backgroundColor: c.colorHex }"
+              />
+              {{ c.color }}
             </button>
           </div>
         </div>
 
         <!-- Beden Seçimi -->
-        <div v-if="product.sizes && product.sizes.length > 0">
+        <div v-if="uniqueSizes.length > 0">
           <p class="mb-2 text-xs font-bold uppercase tracking-wider text-neutral-700">
             Beden: <span class="font-normal text-neutral-500">{{ selectedSize }}</span>
           </p>
           <div class="flex flex-wrap gap-2">
             <button
-              v-for="size in product.sizes"
+              v-for="size in uniqueSizes"
               :key="size"
               type="button"
               class="min-w-[3rem] rounded-md border px-3 py-2 text-xs font-semibold transition-colors"
               :class="
-                selectedSize === String(size)
+                selectedSize === size
                   ? 'border-black bg-black text-white'
                   : 'border-neutral-300 bg-white text-neutral-800 hover:border-black'
               "
-              @click="selectedSize = String(size)"
+              @click="selectedSize = size"
             >
               {{ size }}
             </button>
